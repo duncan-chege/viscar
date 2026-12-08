@@ -69,9 +69,8 @@ function viscar_theme_assets()
     $theme_uri = get_template_directory_uri();
     $theme_dir = get_template_directory();
 
-    // Third-party libraries
-    wp_enqueue_style('bootstrap-icons', 'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css', array(), null);
-    wp_enqueue_style('splide', 'https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css', array(), null);
+    // Third-party libraries. Splide and Bootstrap Icons CSS are @imported in
+    // assets/css/input.css (in the "vendor" layer), so only the scripts load here.
     wp_enqueue_script('splide', 'https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js', array(), null, true);
     wp_enqueue_script('splide-autoscroll', 'https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js', array('splide'), null, true);
 
@@ -83,7 +82,7 @@ function viscar_theme_assets()
     } else {
         // PRODUCTION: use the built CSS file.
         $css = $theme_dir . '/dist/output.css';
-        wp_enqueue_style('viscar-style', $theme_uri . '/dist/output.css', array('bootstrap-icons', 'splide'), file_exists($css) ? filemtime($css) : null);
+        wp_enqueue_style('viscar-style', $theme_uri . '/dist/output.css', array(), file_exists($css) ? filemtime($css) : null);
     }
 
     // Theme JS is loaded directly (not through Vite).
