@@ -62,10 +62,7 @@ $reasons = array(
 );
 ?>
 
-<div class="page-hero-section">
-    <h1> <?php the_title(); ?> </h1>
-    <img src="<?php echo $theme_img; ?>header-vector.svg" alt="">
-</div>
+<?php get_template_part('template-parts/circuit-hero'); ?>
 
 <section class="mx-auto grid max-w-360 grid-cols-[minmax(0,615px)_minmax(0,674px)] items-start justify-between gap-12 pt-21 pr-12 pb-36 pl-11.5 max-lg:grid-cols-1 max-lg:px-8 max-lg:pt-12 max-lg:pb-24">
     <div>

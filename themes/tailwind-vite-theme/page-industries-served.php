@@ -18,18 +18,7 @@ $industries = array(
 );
 ?>
 
-<?php /* The hero's min height matches the circuit image's height at each size (500px wide at md, 802px at lg). */ ?>
-<section class="relative overflow-hidden pb-16 md:min-h-75 md:pb-0 lg:min-h-98">
-    <img class="absolute top-0 right-0 hidden max-w-none md:block md:w-125 md:opacity-60 lg:w-200.5 lg:opacity-100" src="<?php echo $theme_img; ?>industries-circuit.png" alt="">
-    <div class="relative mx-auto max-w-360 px-8 pt-12 md:px-15 md:pt-22.5">
-        <?php /* The circuit lines hug the title: one above its right end, one below its left end. */ ?>
-        <div class="flex w-fit flex-col">
-            <img class="h-6 w-28 self-end md:-mr-2.5 md:w-44" src="<?php echo $theme_img; ?>circuit-line-right.svg" alt="">
-            <h1 class="text-hp-navy">Industries We Serve</h1>
-            <img class="mt-4 h-6 w-28 self-start md:w-44" src="<?php echo $theme_img; ?>circuit-line-left.svg" alt="">
-        </div>
-    </div>
-</section>
+<?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Industries We Serve')); ?>
 
 <section class="px-8 pt-4 pb-20 md:pt-12 md:pb-34 lg:pt-21">
     <p class="mx-auto mb-0 max-w-240 text-center text-[1.1rem] leading-[1.3] font-bold text-hp-navy md:text-[1.25rem] md:leading-[1.05]">Viscar has delivered training, consultancy, projects and managed services across a range of industry verticals for government, non-governmental and private-sector clients across Eastern and Central Africa.</p>

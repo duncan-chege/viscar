@@ -19,8 +19,8 @@
     ?>
 
     <header>
-        <nav id="top-nav" class="relative z-30 min-h-[3.25rem] bg-[#0a0a0a] text-white lg:flex lg:items-stretch">
-            <div class="site-container flex min-h-[3.25rem] w-full flex-wrap items-stretch justify-between">
+        <nav id="top-nav" class="relative z-30 min-h-13 bg-[#0a0a0a] text-white lg:flex lg:items-stretch">
+            <div class="site-container flex min-h-13 w-full flex-wrap items-stretch justify-between">
                 <div class="lg:mr-auto lg:flex lg:items-stretch lg:justify-start">
                     <div class="drop">
                         <a href="<?php echo esc_url(home_url()); ?>" target="_blank">
@@ -51,9 +51,9 @@
             </div>
         </nav>
 
-        <nav id="primary-nav" class="relative z-10 min-h-[3.25rem] bg-white px-3 py-1 lg:flex lg:items-stretch" aria-label="Main navigation">
-            <div class="site-container flex min-h-[3.25rem] w-full items-stretch">
-                <div class="brand-logo flex min-h-[3.25rem] shrink-0 items-stretch lg:-ml-3">
+        <nav class="relative z-10 min-h-13 bg-white px-3 py-1 lg:flex lg:items-stretch" aria-label="Main navigation">
+            <div class="site-container flex min-h-13 w-full items-stretch">
+                <div class="brand-logo flex min-h-13 shrink-0 items-stretch lg:-ml-3">
                     <a href="<?php echo esc_url(home_url('/')); ?>">
                         <img src="<?php echo esc_url($theme_uri); ?>/assets/img/viscar-logo.png" alt="<?php echo esc_attr__('Viscar Industrial Capacity Ltd', 'viscar'); ?>">
                     </a>
@@ -61,7 +61,7 @@
 
                 <!-- Mobile menu button -->
                 <button type="button" id="mobile-menu-toggle"
-                    class="relative ml-auto block h-[3.25rem] w-[3.25rem] cursor-pointer border-0 bg-transparent p-0 text-[#4a4a4a] hover:bg-black/5 lg:hidden"
+                    class="relative ml-auto block h-13 w-13 cursor-pointer border-0 bg-transparent p-0 text-[#4a4a4a] hover:bg-black/5 lg:hidden"
                     aria-label="<?php esc_attr_e('Open menu', 'viscar'); ?>" aria-controls="mobile-menu" aria-expanded="false">
                     <span aria-hidden="true" class="absolute top-[calc(50%-6px)] left-[calc(50%-8px)] block h-px w-4 bg-current"></span>
                     <span aria-hidden="true" class="absolute top-[calc(50%-1px)] left-[calc(50%-8px)] block h-px w-4 bg-current"></span>
