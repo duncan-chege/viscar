@@ -53,11 +53,13 @@ layer(vendor);
   --color-hp-link: #6a9bf7;
   --color-hp-pink: #ffdbdd;
 
-  /* Bulma neutrals the design relied on */
-  --color-text: #4a4a4a;
+  /* Default body text colour (body and paragraphs) */
+  --color-body: #404040;
+
+  /* Bulma neutrals the design relied on
   --color-text-strong: #363636;
   --color-link: #485fc7;
-  --color-border: #dbdbdb;
+  --color-border: #dbdbdb; */
 
   /* Brand gradient used by hero sections and title underlines */
   --gradient-brand: linear-gradient(
@@ -274,7 +276,7 @@ layer(vendor);
   }
 
   body {
-    color: var(--color-text);
+    color: var(--color-body);
     font-family: var(--font-sans);
     font-size: 1em;
     font-weight: 400;
@@ -339,7 +341,7 @@ layer(vendor);
   pre {
     -webkit-overflow-scrolling: touch;
     background-color: #f5f5f5;
-    color: var(--color-text);
+    color: var(--color-body);
     font-size: 0.875em;
     overflow-x: auto;
     padding: 1.25rem 1.5rem;
@@ -419,6 +421,7 @@ layer(vendor);
 
   p {
     margin: 1em 0;
+    color: var(--color-body);
   }
 
   @media (max-width: 1024px) {
@@ -966,7 +969,6 @@ layer(vendor);
     border-top-left-radius: 10px;
   }
 
-
   .subsol-bloc::before {
     width: 0;
     opacity: 0;
@@ -997,10 +999,6 @@ layer(vendor);
     transition: width 0 ease;
   }
 
-
-
-
-
   .subsol-bloc:hover p {
     color: var(--color-viscar-red) !important;
   }
@@ -1008,9 +1006,6 @@ layer(vendor);
   .subsolution-links img {
     height: 80px;
   }
-
-
-
 
   .wires {
     background: url(../img/colored-cables.svg) repeat-x;
@@ -1045,7 +1040,6 @@ layer(vendor);
     background-position-y: center;
   }
 
-
   .red-bg h2,
   .blue-bg h2 {
     color: #fff;
@@ -1065,16 +1059,11 @@ layer(vendor);
     text-transform: capitalize;
   }
 
-
-
-
-
-
   /* CARDS */
   .post-card {
     position: relative;
     max-width: 100%;
-    color: var(--color-text);
+    color: var(--color-body);
     background-color: #fff;
     border-radius: 0.25rem;
     box-shadow:
@@ -1165,7 +1154,6 @@ layer(vendor);
     text-align: left;
     font-size: 15px;
   }
-
 
   /* Partner logos */
   .grid-container {
@@ -1271,7 +1259,6 @@ layer(vendor);
   .iot-trainings h3 {
     font-weight: 900;
   }
-
 
   .solution-section p,
   .solution-section ol,
@@ -1591,13 +1578,6 @@ layer(vendor);
     }
   }
 
-
-
-
-
-
-
-
   /* Tab navigation (courses archive) */
   .tab-nav {
     -webkit-overflow-scrolling: touch;
@@ -1670,18 +1650,6 @@ layer(vendor);
     border-color: var(--color-border);
     border-bottom-color: transparent !important;
   }
-
-
-
-
-
-
-
-
-
-
-
-
 
   /* PROJECTS PAGE */
   .projects-section {
@@ -1839,7 +1807,7 @@ layer(vendor);
     line-height: 1.5;
     text-align: inherit;
     white-space: nowrap;
-    color: var(--color-text);
+    color: var(--color-body);
   }
 
   .select-menu-item:hover {
