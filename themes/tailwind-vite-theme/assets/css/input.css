@@ -431,9 +431,9 @@ layer(vendor);
     line-height: 1;
   }
 
+  /* Paragraphs inherit their colour: #404040 from body by default */
   p {
     margin: 1em 0;
-    color: var(--color-body);
   }
 
   @media (max-width: 1024px) {
@@ -560,7 +560,7 @@ layer(vendor);
   /* Upcoming trainings button */
   .trainings-btn {
     color: #fff;
-    font-size: 14px;
+    font-size: 13px;
     border-radius: 10px;
     display: block;
     background-color: var(--color-viscar-red);
