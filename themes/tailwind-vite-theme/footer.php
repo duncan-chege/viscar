@@ -64,7 +64,7 @@
                         class="bi bi-linkedin px-3" style="font-size: 1.8rem;"></i></a>
 
                 <?php /* TODO: replace # with the TikTok profile URL. */ ?>
-                <a href="#" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok px-3"
+                <a href="https://www.tiktok.com/@viscarcapacity" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok px-3"
                         style="font-size: 1.8rem;"></i></a>
             </div>
 
