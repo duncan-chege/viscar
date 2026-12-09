@@ -39,19 +39,9 @@ layer(vendor);
   --color-dark-red: #ba080b;
   --color-light-blue: #699bf724;
   --color-light-red: #ed7173;
-  --color-sky: #adcaff;
+  --color-sky-blue: #699BF7;
   --color-cream: #fdf4d9;
-  --color-footer-blue: #002d80;
-  --color-subscribe-blue: #171aa4;
 
-  /* Homepage redesign palette */
-  --color-hp-red: #eb272b;
-  --color-hp-navy: #292a6a;
-  --color-hp-ice: #d8e6ff;
-  --color-hp-blue: #0e4cbb;
-  --color-hp-mid-blue: #2e6ad8;
-  --color-hp-link: #6a9bf7;
-  --color-hp-pink: #ffdbdd;
 
   /* Default body text colour (body and paragraphs) */
   --color-body: #404040;
@@ -2432,7 +2422,7 @@ layer(vendor);
 
   .vertical-subscribe {
     padding: 1em 0;
-    background-color: var(--color-subscribe-blue);
+    background-color: var(--color-viscar-blue);
     color: #fff;
     position: sticky;
     top: 0;
@@ -3360,7 +3350,7 @@ layer(vendor);
 
   /* FOOTER */
   .site-footer {
-    background: var(--color-footer-blue) url(../img/footer-background.png);
+    background: var(--color-viscar-blue) url(../img/footer-background.png);
     color: #fff;
     padding: 3em 3em 2em;
     position: relative;

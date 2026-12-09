@@ -6,7 +6,7 @@ get_header();
 $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
 
 // Shared styles.
-$section_title = 'text-[2.25rem] font-extrabold leading-[1.2] text-hp-red max-md:text-[1.75rem]';
+$section_title = 'text-[2.25rem] font-extrabold leading-[1.2] text-viscar-red max-md:text-[1.75rem]';
 // Body copy. Applied to a wrapper so it also styles paragraphs coming from the
 // WordPress editor (the_content), which can't carry classes of their own.
 // Paragraph spacing is added per use (the CEO message is slightly tighter).
@@ -117,7 +117,7 @@ $reasons = array(
         <?php $first = true;
         foreach ($journey as $year => $paragraphs) : ?>
             <li class="group flex items-center gap-6 <?php echo $first ? 'is-current flex-none' : "flex-auto before:mr-auto before:h-0.5 before:max-w-20 before:flex-[1_1_5rem] before:bg-[#ee7274] before:content-[''] max-lg:flex-none max-lg:before:hidden"; ?>" data-target="year-<?php echo esc_attr($year); ?>">
-                <button type="button" class="cursor-pointer border-0 bg-transparent p-0 font-sans text-[2.1rem] font-extrabold leading-[1.2] text-[#fca6a9] transition-colors duration-300 hover:text-hp-red group-[.is-current]:text-hp-red max-md:text-[1.5rem]"><?php echo esc_html($year); ?></button>
+                <button type="button" class="cursor-pointer border-0 bg-transparent p-0 font-sans text-[2.1rem] font-extrabold leading-[1.2] text-[#fca6a9] transition-colors duration-300 hover:text-viscar-red group-[.is-current]:text-viscar-red max-md:text-[1.5rem]"><?php echo esc_html($year); ?></button>
             </li>
         <?php $first = false;
         endforeach; ?>
@@ -159,7 +159,7 @@ $reasons = array(
                 $cell[] = 'max-md:border-b-0';
             } ?>
             <div class="<?php echo implode(' ', $cell); ?>">
-                <span class="mt-[0.3rem] flex h-15.5 flex-[0_0_3.625rem] items-center justify-center text-[2.1rem] leading-none font-extrabold text-white <?php echo $is_left ? 'bg-hp-blue' : 'bg-hp-red'; ?>"><?php echo $i + 1; ?></span>
+                <span class="mt-[0.3rem] flex h-15.5 flex-[0_0_3.625rem] items-center justify-center text-[2.1rem] leading-none font-extrabold text-white <?php echo $is_left ? 'bg-viscar-blue' : 'bg-viscar-red'; ?>"><?php echo $i + 1; ?></span>
                 <div>
                     <h3 class="text-[1.375rem] leading-[1.2] font-bold <?php echo $is_left ? 'text-[#0d4bba]' : 'text-[#e50000]'; ?>"><?php echo $reason['title']; ?></h3>
                     <p class="mt-6 mb-0 text-base leading-[1.2] font-medium text-[#292929]"><?php echo $reason['text']; ?></p>

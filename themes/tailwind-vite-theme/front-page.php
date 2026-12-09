@@ -143,7 +143,7 @@ $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
 $home      = esc_url(home_url('/'));
 
 // Shared section heading style.
-$section_title = 'text-center text-[2.25rem] font-extrabold leading-[1.2] text-hp-red max-md:text-[1.75rem]';
+$section_title = 'text-center text-[2.25rem] font-extrabold leading-[1.2] text-viscar-red max-md:text-[1.75rem]';
 
 $capabilities = array(
     array('title' => 'ICT &amp; Digital<br>Transformation', 'icon' => 'dig-transform-icon.svg', 'link' => 'digital-transformation'),
@@ -169,27 +169,27 @@ $delivery_columns = array(
 // Per-column colours for the delivery cards.
 $delivery_styles = array(
     array(
-        'card'  => 'hover:border-hp-navy hover:shadow-[inset_0_0_0_1px_var(--color-hp-navy)]',
-        'icon'  => 'bg-hp-ice',
-        'title' => 'text-hp-navy',
-        'arrow' => 'bg-hp-navy',
+        'card'  => 'hover:border-sky-blue hover:shadow-[inset_0_0_0_1px_var(--color-viscar-blue)]',
+        'icon'  => 'bg-light-blue',
+        'title' => 'text-viscar-blue',
+        'arrow' => 'bg-viscar-blue',
     ),
     array(
-        'card'  => 'hover:border-hp-red hover:shadow-[inset_0_0_0_1px_var(--color-hp-red)]',
-        'icon'  => 'bg-hp-pink',
-        'title' => 'text-hp-red',
-        'arrow' => 'bg-hp-red',
+        'card'  => 'hover:border-light-red hover:shadow-[inset_0_0_0_1px_var(--color-viscar-red)]',
+        'icon'  => 'bg-light-red/25',
+        'title' => 'text-viscar-red',
+        'arrow' => 'bg-viscar-red',
     ),
 );
 // The red column's cards are slightly taller, as in the design.
 $red_card_heights = array('min-h-69', 'min-h-74.5', 'min-h-72');
 // The featured card shows the active border until any card in the board is hovered.
-$featured_card = '[.hp-deliver-board:not(:hover)_&]:border-hp-navy [.hp-deliver-board:not(:hover)_&]:shadow-[inset_0_0_0_1px_var(--color-hp-navy)]';
+$featured_card = '[.hp-deliver-board:not(:hover)_&]:border-viscar-blue [.hp-deliver-board:not(:hover)_&]:shadow-[inset_0_0_0_1px_var(--color-viscar-blue)]';
 
 // Dashed rule above a training item (19px pattern: 55% dash, rest gap).
 // Written out in full for both sizes
-$training_dash    = 'bg-[linear-gradient(to_right,var(--color-hp-navy)_55%,transparent_0)] bg-size-[19px_2px] bg-position-[top_left] bg-repeat-x pt-6.5';
-$training_dash_md = 'max-md:bg-[linear-gradient(to_right,var(--color-hp-navy)_55%,transparent_0)] max-md:bg-size-[19px_2px] max-md:bg-position-[top_left] max-md:bg-repeat-x max-md:pt-6.5';
+$training_dash    = 'bg-[linear-gradient(to_right,var(--color-viscar-blue)_55%,transparent_0)] bg-size-[19px_2px] bg-position-[top_left] bg-repeat-x pt-6.5';
+$training_dash_md = 'max-md:bg-[linear-gradient(to_right,var(--color-viscar-blue)_55%,transparent_0)] max-md:bg-size-[19px_2px] max-md:bg-position-[top_left] max-md:bg-repeat-x max-md:pt-6.5';
 ?>
 
 <section class="px-8 pt-22.5" id="solutions">
@@ -201,8 +201,8 @@ $training_dash_md = 'max-md:bg-[linear-gradient(to_right,var(--color-hp-navy)_55
                     <img class="relative max-h-29 w-26.25 object-contain" src="<?php echo $theme_img . $cap['icon']; ?>" alt="">
                 </span>
                 <span>
-                    <h4 class="font-bold leading-[1.1] text-hp-navy transition-colors duration-300 group-hover:text-hp-red"><?php echo $cap['title']; ?></h4>
-                    <span class="mt-5.5 inline-block border-b-2 border-current pb-0.5 text-base font-bold text-hp-link transition-colors duration-300 group-hover:text-hp-red">Learn More</span>
+                    <h4 class="font-bold leading-[1.1] text-viscar-blue transition-colors duration-300 group-hover:text-viscar-red"><?php echo $cap['title']; ?></h4>
+                    <span class="mt-5.5 inline-block border-b-2 border-current pb-0.5 text-base font-bold text-sky-blue transition-colors duration-300 group-hover:text-viscar-red">Learn More</span>
                 </span>
             </a>
         <?php endforeach; ?>
@@ -211,7 +211,7 @@ $training_dash_md = 'max-md:bg-[linear-gradient(to_right,var(--color-hp-navy)_55
 
 <section class="px-8 pt-40 max-md:pt-22.5">
     <h2 class="<?php echo $section_title; ?>">A Message From Our CEO</h2>
-    <div class="relative mx-auto mt-12.5 max-w-240.25 overflow-hidden rounded-2xl bg-hp-blue text-white shadow-[0_10px_30px_rgba(0,0,0,0.12)]">
+    <div class="relative mx-auto mt-12.5 max-w-240.25 overflow-hidden rounded-2xl bg-viscar-blue text-white shadow-[0_10px_30px_rgba(0,0,0,0.12)]">
         <svg class="absolute inset-0 h-full w-full max-md:hidden" viewBox="0 0 961 511" preserveAspectRatio="none" aria-hidden="true">
             <rect width="961" height="511" fill="#292a6a" />
             <path fill="#2e6ad8" d="M0 0H534L760 220C820 270 830 330 826 380C824 430 816 470 806 511H0Z" />
@@ -233,13 +233,13 @@ $training_dash_md = 'max-md:bg-[linear-gradient(to_right,var(--color-hp-navy)_55
 
 <section class="mx-auto grid max-w-360 grid-cols-[minmax(0,1fr)_588px] gap-x-8 pt-35 pr-29.5 pl-11.5 max-[1100px]:grid-cols-1 max-[1100px]:gap-y-12 max-[1100px]:px-8 max-[1100px]:pt-22.5">
     <div class="sticky top-[max(2rem,calc(50vh-7rem))] mt-58 max-w-140 self-start max-[1100px]:static max-[1100px]:mt-0 max-[1100px]:max-w-none">
-        <h2 class="text-[2.25rem] font-extrabold leading-[1.2] text-hp-red max-md:text-[1.75rem]">How We Deliver</h2>
-        <p class="mt-11 text-[1.1rem] font-medium leading-[1.1] text-[#373773] max-[1100px]:mt-6 max-[1100px]:leading-[1.35]">Whichever business unit a client engages, Viscar delivers through six complementary modes. Clients may begin with one service and engage others as their needs evolve.</p>
+        <h2 class="text-[2.25rem] font-extrabold leading-[1.2] text-viscar-red max-md:text-[1.75rem]">How We Deliver</h2>
+        <p class="mt-11 text-[1.1rem] font-medium leading-[1.1] text-viscar-blue max-[1100px]:mt-6 max-[1100px]:leading-[1.35]">Whichever business unit a client engages, Viscar delivers through six complementary modes. Clients may begin with one service and engage others as their needs evolve.</p>
     </div>
 
     <div class="hp-deliver-board relative flex w-147 gap-17 max-[1100px]:mx-auto max-sm:w-full max-sm:max-w-[320px] max-sm:flex-col max-sm:gap-6">
-        <span class="absolute top-46.25 left-30.75 h-154 w-81.75 bg-hp-ice max-sm:hidden" aria-hidden="true"></span>
-        <svg class="absolute top-0 left-0 h-260 w-147 fill-none stroke-hp-navy [stroke-linecap:round] stroke-22 max-sm:hidden" viewBox="0 0 588 1040" aria-hidden="true">
+        <span class="absolute top-46.25 left-30.75 h-154 w-81.75 bg-light-blue max-sm:hidden" aria-hidden="true"></span>
+        <svg class="absolute top-0 left-0 h-260 w-147 fill-none stroke-viscar-blue [stroke-linecap:round] stroke-22 max-sm:hidden" viewBox="0 0 588 1040" aria-hidden="true">
             <path d="M200 250C280 290 340 330 352 400" />
             <path d="M250 420C285 470 290 520 292 560C296 610 310 630 340 645" />
             <path d="M190 580C205 660 240 730 340 790" />
@@ -287,14 +287,14 @@ $project_img = 'h-full w-full object-cover transition-transform duration-400 eas
                         <?php } ?>
                     </div>
                     <div class="flex min-h-49.5 flex-1 flex-col px-3.75 pt-4 pb-5.5">
-                        <h3 class="text-[1.25rem] font-bold leading-[1.05] text-hp-navy transition-colors group-hover:text-hp-red"><?php the_title(); ?></h3>
-                        <span class="mt-auto flex items-center gap-2.5 pt-6 text-[0.95rem] font-medium text-hp-navy transition-colors group-hover:text-hp-red">Read More <i class="bi bi-chevron-right text-[0.75rem] [-webkit-text-stroke:0.5px_currentColor]"></i></span>
+                        <h3 class="text-[1.25rem] font-bold leading-[1.05] text-viscar-blue transition-colors group-hover:text-viscar-red"><?php the_title(); ?></h3>
+                        <span class="mt-auto flex items-center gap-2.5 pt-6 text-[0.95rem] font-medium text-viscar-blue transition-colors group-hover:text-viscar-red">Read More <i class="bi bi-chevron-right text-[0.75rem] [-webkit-text-stroke:0.5px_currentColor]"></i></span>
                     </div>
                 </a>
             <?php endwhile; ?>
         </div>
     <?php else : ?>
-        <p class="my-10 text-center text-hp-navy"><?php _e('We are currently updating our projects'); ?></p>
+        <p class="my-10 text-center text-viscar-blue"><?php _e('We are currently updating our projects'); ?></p>
     <?php endif; ?>
     <?php wp_reset_postdata(); ?>
     <a href="<?php echo $home; ?>projects" class="btn btn-center">More Projects</a>
@@ -307,12 +307,12 @@ $up_trainings = new WP_Query(array(
 ));
 ?>
 
-<section class="mt-29.25 grid grid-cols-[35.7%_1fr] bg-hp-ice max-md:mt-17.5 max-md:grid-cols-1">
+<section class="mt-29.25 grid grid-cols-[35.7%_1fr] bg-light-blue max-md:mt-17.5 max-md:grid-cols-1">
     <div class="relative min-h-75">
         <img class="absolute inset-0 h-full w-full object-cover" src="<?php echo $theme_img; ?>trainings-img.png" alt="">
     </div>
     <div class="px-8 pt-11 pb-6 max-md:py-10">
-        <h3 class="text-center font-extrabold leading-[1.2] text-hp-navy max-md:text-[1.75rem]">Our Upcoming Trainings</h3>
+        <h3 class="text-center font-extrabold leading-[1.2] text-viscar-blue max-md:text-[1.75rem]">Our Upcoming Trainings</h3>
         <?php if ($up_trainings->have_posts()) : ?>
             <div class="mt-12 ml-12 grid grid-cols-[repeat(2,minmax(0,340px))] gap-x-23.75 max-[1100px]:ml-0 max-[1100px]:gap-x-10 max-md:mt-9 max-md:grid-cols-1">
                 <?php while ($up_trainings->have_posts()) : $up_trainings->the_post();
@@ -330,7 +330,7 @@ $up_trainings = new WP_Query(array(
                     $end_date   = viscar_format_date(viscar_field('end_date'));
                     ?>
                     <a href="<?php the_permalink(); ?>" class="group pb-6 <?php echo $dash; ?>">
-                        <h5 class="font-bold capitalize leading-[1.1] text-hp-navy transition-colors duration-300 group-hover:text-hp-red"><?php the_title(); ?></h5>
+                        <h5 class="font-bold capitalize leading-[1.1] text-viscar-blue transition-colors duration-300 group-hover:text-viscar-red"><?php the_title(); ?></h5>
                         <p class="mt-2.5 text-base font-medium text-[#5e5e5e]">
                             <?php echo esc_html($start_date); ?>
                             <?php if ($end_date) {
@@ -341,7 +341,7 @@ $up_trainings = new WP_Query(array(
                 <?php endwhile; ?>
             </div>
         <?php else : ?>
-            <h4 class="soon-trainings mt-15 text-center text-hp-navy"><?php _e('New trainings are coming soon'); ?></h4>
+            <h4 class="soon-trainings mt-15 text-center text-viscar-blue"><?php _e('New trainings are coming soon'); ?></h4>
             <div class="loader-line trainings"></div>
         <?php endif; ?>
         <?php wp_reset_postdata(); ?>
@@ -400,7 +400,7 @@ $up_trainings = new WP_Query(array(
 
 <?php /* The CTA overlaps the top of the footer; `.home .site-footer` in input.css adds the matching footer padding. */ ?>
 <section class="relative z-2 -mb-27.5 px-8 pt-30 max-md:-mb-15 max-md:pt-17.5">
-    <div class="relative mx-auto flex min-h-82.5 max-w-265.75 items-start justify-between gap-8 overflow-hidden rounded-[18px] bg-hp-navy py-16 pr-32 pl-16 text-white max-[1100px]:pr-14.25 max-md:min-h-0 max-md:flex-col max-md:bg-hp-blue max-md:px-6 max-md:py-10">
+    <div class="relative mx-auto flex min-h-82.5 max-w-265.75 items-start justify-between gap-8 overflow-hidden rounded-[18px] bg-viscar-blue py-16 pr-32 pl-16 text-white max-[1100px]:pr-14.25 max-md:min-h-0 max-md:flex-col max-md:bg-viscar-blue max-md:px-6 max-md:py-10">
         <svg class="absolute inset-0 h-full w-full max-md:hidden" viewBox="0 0 1063 330" preserveAspectRatio="none" aria-hidden="true">
             <rect width="1063" height="330" fill="#292a6a" />
             <polygon fill="#2e6ad8" points="0,0 494,0 669,330 0,330" />
