@@ -39,9 +39,8 @@ layer(vendor);
   --color-dark-red: #ba080b;
   --color-light-blue: #699bf724;
   --color-light-red: #ed7173;
-  --color-sky-blue: #699BF7;
+  --color-sky-blue: #699bf7;
   --color-cream: #fdf4d9;
-
 
   /* Default body text colour (body and paragraphs) */
   --color-body: #404040;
@@ -397,7 +396,7 @@ layer(vendor);
     margin-top: 0;
     font-size: 3rem;
     font-weight: 900;
-    line-height: 1;
+    line-height: 1.2;
   }
 
   h2 {
