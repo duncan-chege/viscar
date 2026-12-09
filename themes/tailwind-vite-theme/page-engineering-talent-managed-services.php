@@ -79,7 +79,7 @@ $areas = array(
                     <?php endif; ?>
                     <ul class="mt-4 flex list-none flex-wrap gap-2">
                         <?php foreach ($area['tags'] as $tag) : ?>
-                            <li class="rounded-full bg-light-red/20 px-3 py-1 text-[0.8125rem] font-semibold text-dark-red"><?php echo esc_html($tag); ?></li>
+                            <li class="rounded-full bg-light-red/20 px-3 py-1 text-[0.8rem] font-semibold text-dark-red"><?php echo esc_html($tag); ?></li>
                         <?php endforeach; ?>
                     </ul>
                 </article>
