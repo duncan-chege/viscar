@@ -15,7 +15,8 @@ $hero_title = isset($args['title']) ? $args['title'] : get_the_title();
         <?php /* The circuit lines hug the title: one above its right end, one below its left end. */ ?>
         <div class="flex w-fit flex-col">
             <img class="mb-4 h-6 w-28 self-end md:-mr-2.5 md:w-44" src="<?php echo $hero_img; ?>circuit-line-right.svg" alt="">
-            <h1 class="text-hp-navy"><?php echo esc_html($hero_title); ?></h1>
+            <?php /* Animated gradient text (keyframes: title-gradient in input.css); static for reduced-motion users. */ ?>
+            <h1 class="animate-title-gradient bg-linear-to-r from-viscar-blue via-viscar-red to-viscar-blue bg-size-[200%_auto] bg-clip-text text-transparent motion-reduce:animate-none"><?php echo esc_html($hero_title); ?></h1>
             <img class="mt-4 h-6 w-28 self-start md:w-44" src="<?php echo $hero_img; ?>circuit-line-left.svg" alt="">
         </div>
     </div>

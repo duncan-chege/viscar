@@ -78,6 +78,18 @@ layer(vendor);
   --animate-scroll-text: scroll-text 10s linear infinite;
   --animate-logo-slide: logo-slide 25s linear infinite;
   --animate-loader-line: loader-line 1s linear infinite;
+  --animate-title-gradient: title-gradient 6s ease-in-out infinite;
+
+  /* Page titles: slides a blue → red → blue gradient (sized 200%) back and forth. */
+  @keyframes title-gradient {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
 
   @keyframes scroll-text {
     from {
