@@ -2,7 +2,8 @@
 /**
  * Page hero: title between two circuit lines, with the circuit graphic on the right.
  *
- * Optional $args: 'title' — heading text (defaults to the page title).
+ * Optional $args: 'title' — heading text (defaults to the page title). May contain
+ * <br> to control where the title wraps; all other HTML is stripped.
  */
 $hero_img   = esc_url(get_template_directory_uri()) . '/assets/img/';
 $hero_title = isset($args['title']) ? $args['title'] : get_the_title();
@@ -16,7 +17,7 @@ $hero_title = isset($args['title']) ? $args['title'] : get_the_title();
         <div class="flex w-fit flex-col">
             <img class="mb-4 h-6 w-28 self-end md:-mr-2.5 md:w-44" src="<?php echo $hero_img; ?>circuit-line-right.svg" alt="">
             <?php /* Animated gradient text (keyframes: title-gradient in input.css); static for reduced-motion users. */ ?>
-            <h1 class="animate-title-gradient bg-linear-to-r from-viscar-blue via-viscar-red to-viscar-blue bg-size-[200%_auto] bg-clip-text text-transparent motion-reduce:animate-none"><?php echo esc_html($hero_title); ?></h1>
+            <h1 class="animate-title-gradient bg-linear-to-r from-viscar-blue via-viscar-red to-viscar-blue bg-size-[200%_auto] bg-clip-text text-transparent motion-reduce:animate-none"><?php echo wp_kses($hero_title, array('br' => array())); ?></h1>
             <img class="mt-4 h-6 w-28 self-start md:w-44" src="<?php echo $hero_img; ?>circuit-line-left.svg" alt="">
         </div>
     </div>
