@@ -62,6 +62,10 @@
 
                 <a href="https://www.linkedin.com/company/viscar-industrial-capacity/" target="_blank"><i
                         class="bi bi-linkedin px-3" style="font-size: 1.8rem;"></i></a>
+
+                <?php /* TODO: replace # with the TikTok profile URL. */ ?>
+                <a href="#" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok px-3"
+                        style="font-size: 1.8rem;"></i></a>
             </div>
 
             <h5 class="pt-12 pb-3" style="font-weight:600;"> Our Regional Offices</h5>
