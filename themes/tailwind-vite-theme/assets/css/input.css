@@ -605,6 +605,7 @@ layer(vendor);
     list-style: none;
     margin: 0;
     padding: 0;
+    font-size: 0.9375rem; /* 15px */
   }
 
   .primary-menu li {
@@ -717,6 +718,7 @@ layer(vendor);
     list-style: none;
     margin: 0;
     padding: 0.5rem 0 1rem;
+    font-size: 0.9375rem; /* 15px */
   }
 
   .drawer-menu a {
