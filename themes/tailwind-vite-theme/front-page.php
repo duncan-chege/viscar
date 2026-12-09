@@ -276,7 +276,7 @@ $project_img = 'h-full w-full object-cover transition-transform duration-400 eas
 <section class="mx-auto max-w-360.5 px-8 pt-17.5 md:px-11.5 md:pt-22.5">
     <h2 class="<?php echo $section_title; ?>">Latest Projects</h2>
     <?php if ($projects->have_posts()) : ?>
-        <div class="mt-9 mb-12 grid gap-8 sm:mt-12 sm:grid-cols-2 min-[1100px]:grid-cols-4 min-[1100px]:gap-7.5">
+        <div class="mt-9 mb-12 grid gap-8 sm:mt-12 sm:grid-cols-2 lg:grid-cols-4">
             <?php while ($projects->have_posts()) : $projects->the_post(); ?>
                 <a href="<?php the_permalink(); ?>" class="group flex flex-col bg-white shadow-[0_3px_6px_rgba(0,0,0,0.16)] transition-transform duration-300 hover:-translate-y-1.5">
                     <div class="h-60 overflow-hidden">
