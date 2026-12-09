@@ -1,2 +1,7 @@
 # Temporary files from WordPress core/plugin updates
 upgrade/
+
+# Server-only: LiteSpeed Cache plugin and its cache/data folder
+litespeed/
+plugins/litespeed-cache/
+
