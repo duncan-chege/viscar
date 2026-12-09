@@ -1964,7 +1964,7 @@ layer(vendor);
 
   .blue-links .course-name,
   .blue-links h5 {
-    color: var(--color-sky);
+    color: var(--color-sky-blue);
     width: fit-content;
   }
 
@@ -1995,7 +1995,7 @@ layer(vendor);
   }
 
   .blue-links a::after {
-    border-bottom: 2px dashed var(--color-sky);
+    border-bottom: 2px dashed var(--color-sky-blue);
   }
 
   .extra-courses .course-name::after {
@@ -2546,7 +2546,7 @@ layer(vendor);
   .energy-btn:hover,
   .process-btn.active,
   .energy-btn.active {
-    background: var(--color-sky);
+    background: var(--color-sky-blue);
     color: var(--color-viscar-blue);
     border: 2px solid;
   }
@@ -3035,7 +3035,7 @@ layer(vendor);
   }
 
   .cyber-services p {
-    color: var(--color-sky);
+    color: var(--color-sky-blue);
   }
 
   .sign-off {
@@ -3189,7 +3189,7 @@ layer(vendor);
   }
 
   .active-tab {
-    border-bottom: 7px solid var(--color-sky) !important;
+    border-bottom: 7px solid var(--color-sky-blue) !important;
 
     @media (max-width: 1024px) {
       border-bottom: none !important;
@@ -3212,7 +3212,7 @@ layer(vendor);
 
   .subsolution-tabs > button {
     background: var(--color-viscar-blue);
-    color: var(--color-sky);
+    color: var(--color-sky-blue);
     font-family: "Mulish", sans-serif;
     font-size: 1.2rem;
     padding: 1em;
@@ -3372,11 +3372,11 @@ layer(vendor);
   }
 
   footer a:hover {
-    color: var(--color-sky);
+    color: var(--color-sky-blue);
   }
 
   .developer {
-    color: var(--color-sky);
+    color: var(--color-sky-blue);
     font-size: 14px;
   }
 
