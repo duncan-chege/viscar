@@ -9,7 +9,6 @@ $hero_img   = esc_url(get_template_directory_uri()) . '/assets/img/';
 $hero_title = isset($args['title']) ? $args['title'] : get_the_title();
 ?>
 
-<?php ?>
 <section class="relative overflow-hidden md:min-h-75 lg:min-h-98">
     <img class="absolute top-0 right-0 hidden max-w-none md:block md:w-125 md:opacity-60 lg:w-200.5 lg:opacity-100" src="<?php echo $hero_img; ?>circuit-hero.png" alt="">
     <div class="relative mx-auto max-w-360 px-8 pt-12 md:px-15 md:pt-22.5">
