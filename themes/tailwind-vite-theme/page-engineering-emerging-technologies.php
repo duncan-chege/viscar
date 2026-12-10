@@ -13,7 +13,7 @@ $heading_colour = 'text-[#1d1f5e]';
 /*
  * Solution tabs. Each tab has a photo (sticky beside the content from lg) and
  * a list of groups. A group can have:
- * - 'text'    — a paragraph (may contain <strong>)
+ * - 'text'    — a paragraph 
  * - 'items'   — numbered entries (title, optional text, optional 'link' for a "View Training" button)
  * - 'bullets' — a bulleted list
  * Tabs other than the first hold placeholder copy until the content arrives.
@@ -89,7 +89,57 @@ $solutions = array(
             ),
         ),
     ),
-    array('id' => 'electrical-power', 'label' => 'Electrical &amp; Power Systems'),
+    array(
+        'id'     => 'electrical-power',
+        'label'  => 'Electrical &amp; Power Systems',
+        'image'  => 'engineering-emerging-electrical.webp',
+        'alt'    => 'High-voltage insulators and line traps at an electrical substation',
+        'groups' => array(
+            array(
+                'title' => 'Solution Overview',
+                'text'  => 'Licensed High-Voltage (HV) and Low-Voltage (LV) electrical engineering works (<strong>EPRA Class A1</strong> & <strong>NCA 1</strong>) ensuring safe energization, captive power reliability, and power quality optimization.',
+            ),
+            array(
+                'title' => 'Training Programmes',
+                'items' => array(
+                    array(
+                        'title' => 'Electrical & Power Systems Operations and Maintenance',
+                        'text'  => 'Competency-based practical courses in HV/LV switchgear operation, protection relays, transformer maintenance, motor control centres (MCCs), and industrial electronics troubleshooting',
+                    ),
+                    array(
+                        'title' => 'Electrical Safety & Lockout/Tagout (LOTO)',
+                        'text'  => 'Statutory safe-isolation, arc-flash awareness, and high-voltage switching governance',
+                    ),
+                    array(
+                        'title' => 'Electrical Systems Design (ESD)',
+                        'text'  => '40-hour hybrid course (AutoCAD Electrical & EPLAN) covering schematic design, load calculation, BOM generation, MCC/PFC panel design, earthing, and standards compliance (IEC, BS, KEBS, EPRA).',
+                        'link'  => $courses,
+                    ),
+                ),
+            ),
+            array(
+                'title' => 'Technical Support Services (Repairs & Maintenance & Equipment Upgrade)',
+                'items' => array(
+                    array(
+                        'title' => 'Repairs & Preventive Maintenance',
+                        'text'  => 'Substation testing, switchgear servicing, circuit breaker replacement, thermal imaging/condition assessment of busbars, and uninterruptible power supply (UPS) servicing',
+                    ),
+                    array(
+                        'title' => 'Equipment & Infrastructure Upgrades',
+                        'text'  => 'Main LV distribution board upgrades, outgoing-circuit rewiring and dressing, cable termination correction, surge protection retrofits, and working-clearance remediation',
+                    ),
+                ),
+            ),
+            array(
+                'title' => 'Advisory & Audit',
+                'text'  => 'Electrical infrastructure documentation, power quality and harmonic analysis, load-flow/short-circuit studies, statutory electrical safety audits, and captive power redundancy assessments',
+            ),
+            array(
+                'title' => 'Engineering Projects',
+                'text'  => 'Turnkey design, supply, installation, testing, and commissioning of HV/LV power distribution networks, substations, Power Factor Correction (PFC) banks to cut kVA peak demand charges, and centralized UPS backup systems for critical control panels',
+            ),
+        ),
+    ),
     array('id' => 'process-energy', 'label' => 'Process, Energy &amp; Reliability Optimisation'),
     array('id' => 'fluid-power', 'label' => 'Fluid Power'),
     array('id' => 'leap', 'label' => 'LEAP'),
