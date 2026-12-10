@@ -140,7 +140,55 @@ $solutions = array(
             ),
         ),
     ),
-    array('id' => 'process-energy', 'label' => 'Process, Energy &amp; Reliability Optimisation'),
+    array(
+        'id'     => 'process-energy',
+        'label'  => 'Process, Energy &amp; Reliability Optimisation',
+        'image'  => 'engineering-emerging-process.webp',
+        'alt'    => 'A team reviewing performance charts and reports around a table',
+        'groups' => array(
+            array(
+                'title' => 'Solution Overview',
+                'text'  => 'Data-driven operational excellence, energy efficiency, and asset integrity programs engineered to eliminate unplanned downtime, cut energy costs, and uphold international engineering standards.',
+            ),
+            array(
+                'title' => 'Training Programmes',
+                'items' => array(
+                    array(
+                        'title' => 'Reliability & Maintenance Engineering',
+                        'text'  => 'Practical courses in Condition-Based Monitoring (CBM), Reliability-Centred Maintenance (RCM), root-cause failure analysis (RCFA), and Air Conditioning & Refrigeration systems',
+                    ),
+                    array(
+                        'title' => 'Operational Excellence & Energy Management',
+                        'text'  => 'World Class Manufacturing (WCM), Lean manufacturing principles, and ISO 50001 energy management implementation',
+                    ),
+                ),
+            ),
+            array(
+                'title' => 'Technical Support Services (Repairs & Maintenance & Equipment Upgrade)',
+                'items' => array(
+                    array(
+                        'title' => 'Repairs & Preventive Maintenance',
+                        'text'  => 'Predictive and condition-based maintenance support, vibration/thermal monitoring, valve and actuator overhauls, and turnaround maintenance execution',
+                    ),
+                    array(
+                        'title' => 'Equipment & Process Upgrades',
+                        'text'  => 'Energy-efficiency retrofits, power and energy sub-metering integration, and process control loop tuning',
+                    ),
+                ),
+            ),
+            array(
+                'title' => 'Advisory & Audit',
+                'text'  => array(
+                    'Investment-grade energy audits, plant efficiency diagnostics, WCM/Lean process improvement audits, and maintenance strategy optimization',
+                    'Asset integrity and compliance audits covering Non-Destructive Testing (NDT), Process Safety Management (PSM), and API 650/653/570 & ASME B31.3 standards',
+                ),
+            ),
+            array(
+                'title' => 'Engineering Projects',
+                'text'  => 'Implementation of integrated power and energy monitoring platforms, industrial energy-saving retrofits, and reliability/condition-monitoring sensorization projects across manufacturing, utility, and oil & gas facilities',
+            ),
+        ),
+    ),
     array('id' => 'fluid-power', 'label' => 'Fluid Power'),
     array('id' => 'leap', 'label' => 'LEAP'),
 );
