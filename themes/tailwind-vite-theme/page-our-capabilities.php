@@ -101,8 +101,9 @@ $render_card = function ($card, $i) use ($theme_img, $themes) {
     <?php /* Hover/focus edge (linked cards only): a 2px outline drawn inside the card over its 1px border. Outlines take no layout space, so nothing shifts; its colour fades in from transparent. */ ?>
     <article class="relative w-full border bg-white outline-2 -outline-offset-2 outline-transparent transition-colors duration-300 <?php echo $t['border'] . ' ' . $order[$i] . ($url ? ' ' . $t['hover'] : ''); ?>">
         <?php /* Photo, tint and title stacked in one grid cell. The box is deliberately not positioned, so the title link's overlay (below) stretches over the whole card rather than just the photo. */ ?>
-        <div class="grid aspect-603/464 overflow-hidden">
-            <img class="col-start-1 row-start-1 h-full w-full object-cover" src="<?php echo $theme_img . $card['image']; ?>" alt="" loading="lazy">
+        <?php /* The row is locked to the box's height (minmax(0,1fr)) and the photo may shrink into it (min-h-0); otherwise the photo's natural height stretches the row past the box and the bottom-aligned title gets clipped. */ ?>
+        <div class="grid aspect-603/464 grid-rows-[minmax(0,1fr)] overflow-hidden">
+            <img class="col-start-1 row-start-1 h-full min-h-0 w-full object-cover" src="<?php echo $theme_img . $card['image']; ?>" alt="" loading="lazy">
             <span class="col-start-1 row-start-1 <?php echo $t['overlay']; ?>" aria-hidden="true"></span>
             <h3 class="col-start-1 row-start-1 self-end px-7 pb-5 font-bold text-white">
                 <?php if ($url) : ?>
