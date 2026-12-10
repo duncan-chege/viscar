@@ -87,6 +87,9 @@ function viscar_theme_assets()
 
     // Theme JS is loaded directly (not through Vite).
     wp_enqueue_script('viscar-main', $theme_uri . '/assets/js/main.js', array('splide', 'splide-autoscroll'), filemtime($theme_dir . '/assets/js/main.js'), true);
+
+    // Animated connectivity globe for the page hero; exits early on pages without it.
+    wp_enqueue_script('viscar-hero-globe', $theme_uri . '/assets/js/hero-globe.js', array(), filemtime($theme_dir . '/assets/js/hero-globe.js'), true);
 }
 add_action('wp_enqueue_scripts', 'viscar_theme_assets');
 

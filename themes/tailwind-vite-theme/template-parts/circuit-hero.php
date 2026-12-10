@@ -9,8 +9,11 @@ $hero_img   = esc_url(get_template_directory_uri()) . '/assets/img/';
 $hero_title = isset($args['title']) ? $args['title'] : get_the_title();
 ?>
 
-<section class="relative overflow-hidden md:min-h-75 lg:min-h-98">
-    <img class="absolute top-0 right-0 hidden max-w-none md:block md:w-125 md:opacity-60 lg:w-200.5 lg:opacity-100" src="<?php echo $hero_img; ?>circuit-hero.png" alt="">
+<section class="relative overflow-hidden md:min-h-75 lg:min-h-100">
+    <?php /* Still image of the globe (a 2x render of the script's reduced-motion frame): shown until the animated globe (assets/js/hero-globe.js) draws its first frame, and for visitors without JavaScript. */ ?>
+    <img class="absolute top-0 right-0 hidden max-w-none md:block md:w-125 md:opacity-60 lg:w-200.5 lg:opacity-100" src="<?php echo $hero_img; ?>hero-globe.png" alt="" data-hero-globe-fallback>
+    <?php /* Animated dotted globe with arcs linking dots; same footprint as the image (802×479). Transparent until the script runs. */ ?>
+    <canvas class="pointer-events-none absolute top-0 right-0 hidden aspect-802/479 md:block md:w-125 md:opacity-60 lg:w-200.5 lg:opacity-100" aria-hidden="true" data-hero-globe></canvas>
     <div class="relative mx-auto max-w-360 px-8 pt-12 md:px-15 md:pt-22.5">
         <?php /* The circuit lines hug the title: one above its right end, one below its left end. */ ?>
         <div class="flex w-fit lg:max-w-1/2 flex-col">
