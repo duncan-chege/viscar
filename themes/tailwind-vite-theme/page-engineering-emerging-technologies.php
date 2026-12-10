@@ -15,12 +15,8 @@ $heading_colour = 'text-[#1d1f5e]';
  * a list of groups. A group can have:
  * - 'text'    — a paragraph, or an array of paragraphs
  * - 'items'   — numbered entries (title, optional 'duration' shown on its own line under the title, optional text, optional 'link' for a "View Training" button)
- * - 'bullets' — a bulleted list
- * A tab can also have a 'heading' shown above its groups.
- * Tabs other than the first hold placeholder copy until the content arrives.
- */
+ * - 'bullets' — a bulleted list */
 $courses = $home . 'courses/';
-$placeholder_text = 'Content for this solution is coming soon.';
 
 $solutions = array(
     array(
@@ -239,17 +235,33 @@ $solutions = array(
             ),
         ),
     ),
-    array('id' => 'leap', 'label' => 'LEAP'),
+    array(
+        'id'      => 'leap',
+        'label'   => 'LEAP',
+        'heading' => 'Leadership in Engineering Advancement Programme',
+        'image'   => 'engineering-emerging-leap.webp',
+        'alt'     => 'Trainees gathered around a workbench as one tests a circuit with a multimeter',
+        'groups'  => array(
+            array(
+                'title' => 'Solution Overview',
+                'text'  => 'Viscar’s structured capability-building and engineering leadership solution equipping technical supervisors, senior engineers, and engineering executives to bridge technical mastery with commercial acumen, project execution, and organizational leadership.',
+            ),
+            array(
+                'title' => 'Training Programmes',
+                'items' => array(
+                    array(
+                        'title' => 'Tiered Leadership Tracks',
+                        'text'  => 'Executive Engineering Leadership Program, Engineering Leadership & Management Accelerator Program, Senior Engineer Leadership Program, and Women in Engineering Leadership / Masterclass',
+                    ),
+                    array(
+                        'title' => 'Commercial & Supervisory Tracks:',
+                        'text'  => 'Business Consulting Engineer, Competent Business Engineer, Competent Technical Supervisor, and Optimal Technician Empowerment—blending online/in-person workshops with structured mentorship from seasoned industry leaders.',
+                    ),
+                ),
+            ),
+        ),
+    ),
 );
-
-// Fill the placeholder tabs with the first tab's photo and a stub overview.
-foreach ($solutions as $i => $solution) {
-    $solutions[$i] += array(
-        'image'  => $solutions[0]['image'],
-        'alt'    => $solutions[0]['alt'],
-        'groups' => array(array('title' => 'Solution Overview', 'text' => $placeholder_text)),
-    );
-}
 ?>
 
 <?php get_template_part('template-parts/breadcrumb-bar'); ?>
