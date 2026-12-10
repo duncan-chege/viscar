@@ -7,14 +7,14 @@ $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
 
 // Card titles alternate red / navy in a checkerboard across the two rows.
 $industries = array(
-    array('title' => 'Energy &amp; Power', 'image' => 'industries-energy.jpg', 'red' => true, 'text' => 'Utilities, power generation and transmission—training, energy audits, automation and safety projects.'),
-    array('title' => 'Oil &amp; Gas', 'image' => 'industries-oil-gas.jpg', 'red' => false, 'text' => 'Safety, process optimisation and technical support for upstream, midstream and downstream operations.'),
-    array('title' => 'ICT &amp; Telecommunications', 'image' => 'industries-ict.jpg', 'red' => true, 'text' => 'Network infrastructure, cybersecurity, and digital transformation advisory and projects.'),
-    array('title' => 'Manufacturing', 'image' => 'industries-manufacturing.jpg', 'red' => false, 'text' => 'Process optimisation, industrial automation, WCM/Lean implementation and technical training.'),
-    array('title' => 'Water, Transport &amp; Infrastructure', 'image' => 'industries-water.jpg', 'red' => false, 'text' => 'Engineering training, technical support and safety compliance for public infrastructure bodies.'),
-    array('title' => 'Financial Services &amp; Enterprise', 'image' => 'industries-financial.jpg', 'red' => true, 'text' => 'Digital transformation, cybersecurity and ICT managed services.'),
-    array('title' => 'Government &amp; Development Partners', 'image' => 'industries-government.jpg', 'red' => false, 'text' => 'Capacity building, sector consultancy and program-based training.'),
-    array('title' => 'Education (TVETs &amp; Universities)', 'image' => 'industries-education.jpg', 'red' => true, 'text' => 'Didactic equipment, laboratory design, and training-of-trainers programmes.'),
+    array('title' => 'Energy &amp; Power', 'image' => 'industries-energy.webp', 'red' => true, 'text' => 'Utilities, power generation and transmission—training, energy audits, automation and safety projects.'),
+    array('title' => 'Oil &amp; Gas', 'image' => 'industries-oil-gas.webp', 'red' => false, 'text' => 'Safety, process optimisation and technical support for upstream, midstream and downstream operations.'),
+    array('title' => 'ICT &amp; Telecommunications', 'image' => 'industries-ict.webp', 'red' => true, 'text' => 'Network infrastructure, cybersecurity, and digital transformation advisory and projects.'),
+    array('title' => 'Manufacturing', 'image' => 'industries-manufacturing.webp', 'red' => false, 'text' => 'Process optimisation, industrial automation, WCM/Lean implementation and technical training.'),
+    array('title' => 'Water, Transport &amp; Infrastructure', 'image' => 'industries-water.webp', 'red' => false, 'text' => 'Engineering training, technical support and safety compliance for public infrastructure bodies.'),
+    array('title' => 'Financial Services &amp; Enterprise', 'image' => 'industries-financial.webp', 'red' => true, 'text' => 'Digital transformation, cybersecurity and ICT managed services.'),
+    array('title' => 'Government &amp; Development Partners', 'image' => 'industries-government.webp', 'red' => false, 'text' => 'Capacity building, sector consultancy and program-based training.'),
+    array('title' => 'Education (TVETs &amp; Universities)', 'image' => 'industries-education.webp', 'red' => true, 'text' => 'Didactic equipment, laboratory design, and training-of-trainers programmes.'),
 );
 ?>
 
