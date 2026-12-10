@@ -16,6 +16,7 @@ $heading_colour = 'text-[#1d1f5e]';
  * - 'text'    — a paragraph, or an array of paragraphs
  * - 'items'   — numbered entries (title, optional 'duration' shown on its own line under the title, optional text, optional 'link' for a "View Training" button)
  * - 'bullets' — a bulleted list
+ * A tab can also have a 'heading' shown above its groups.
  * Tabs other than the first hold placeholder copy until the content arrives.
  */
 $courses = $home . 'courses/';
@@ -282,6 +283,9 @@ foreach ($solutions as $i => $solution) {
                     <img class="aspect-824/1000 w-full max-w-112.5 justify-self-center rounded-2xl object-cover lg:sticky lg:top-8" src="<?php echo $theme_img . $solution['image']; ?>" alt="<?php echo esc_attr($solution['alt']); ?>" loading="lazy">
 
                     <div class="max-w-170 text-body">
+                        <?php if (!empty($solution['heading'])) : ?>
+                            <h3 class="mb-8 text-center text-[1.4rem] font-bold leading-tight <?php echo $heading_colour; ?>"><?php echo esc_html($solution['heading']); ?></h3>
+                        <?php endif; ?>
                         <?php foreach ($solution['groups'] as $g => $group) : ?>
                             <h4 class="text-center font-bold leading-tight <?php echo ($g ? 'mt-10 ' : '') . $heading_colour; ?>"><?php echo esc_html($group['title']); ?></h4>
 
