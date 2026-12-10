@@ -10,8 +10,7 @@ $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
  * Capability cards. Order is reading order; on desktop odd cards sit in the
  * left column and even cards in the (offset) right column.
  *
- * Each "explore" link is label => page slug. The link points to the page with
- * that slug if it exists, otherwise to '#' until the page is created.
+ * 'areas' lists what each capability covers. They are shown as static tags.
  */
 $capabilities = array(
     array(
@@ -19,12 +18,12 @@ $capabilities = array(
         'image'   => 'capabilities-engineering.jpg',
         'theme'   => 'blue',
         'text'    => 'We design, integrate, install and optimise engineering systems that improve industrial performance, reliability and efficiency. Through hands-on training and technical expertise, we also build the engineering capabilities needed for sustainable industrial growth.',
-        'explore' => array(
-            'Industrial Automation'              => 'industrial-automation',
-            'Electrical &amp; Power Systems'     => 'electrical-power-systems',
-            'Process Optimization'               => 'process-optimization',
-            'Didactic &amp; Laboratory Solutions' => 'didactic-laboratory-solutions',
-            'Engineering Projects'               => 'engineering-projects',
+        'areas'   => array(
+            'Industrial Automation',
+            'Electrical &amp; Power Systems',
+            'Process Optimization',
+            'Didactic &amp; Laboratory Solutions',
+            'Engineering Projects',
         ),
     ),
     array(
@@ -32,12 +31,12 @@ $capabilities = array(
         'image'   => 'capabilities-ict.jpg',
         'theme'   => 'red',
         'text'    => 'We help organizations harness ICT and digital technologies through telecommunications infrastructure, data center and cloud capabilities, cybersecurity, and emerging technologies to support innovation and sustainable growth.',
-        'explore' => array(
-            'Telecommunications'                 => 'telecommunications',
-            'Data Centers &amp; Cloud'           => 'cloud-solutions',
-            'Cybersecurity'                      => 'cyber-security-solutions',
-            'AI &amp; Emerging Technologies'     => 'ai-emerging-technologies',
-            'ICT Projects &amp; Emerged Services' => 'ict-projects',
+        'areas'   => array(
+            'Telecommunications',
+            'Data Centers &amp; Cloud',
+            'Cybersecurity',
+            'AI &amp; Emerging Technologies',
+            'ICT Projects &amp; Emerged Services',
         ),
     ),
     array(
@@ -45,11 +44,11 @@ $capabilities = array(
         'image'   => 'capabilities-safety.jpg',
         'theme'   => 'blue',
         'text'    => 'We help organisations strengthen workplace safety and protect people and assets through safety training, inspections, audits, consultancy, and the supply and installation of relevant safety equipment.',
-        'explore' => array(
-            'Safety Training'                         => 'safety-training',
-            'Inspection &amp; Audits'                 => 'inspection-audits',
-            'PPE &amp; Safety Equipment'              => 'ppe-safety-equipment',
-            'Safety Consultancy &amp; Systems Design' => 'safety-consultancy',
+        'areas'   => array(
+            'Safety Training',
+            'Inspection &amp; Audits',
+            'PPE &amp; Safety Equipment',
+            'Safety Consultancy &amp; Systems Design',
         ),
     ),
     array(
@@ -57,39 +56,34 @@ $capabilities = array(
         'image'   => 'capabilities-talent.jpg',
         'theme'   => 'red',
         'text'    => 'We develop industry-ready engineering talent and provide technical personnel and managed services to support clients’ staffing needs, maintenance activities and ongoing operations.',
-        'explore' => array(
-            'Engineering Graduate Development Programme (EGDP)'    => 'egdp',
-            'Managed Services'                                     => 'managed-services',
-            'Leadership in Engineering Advancement Programme (LEAP)' => 'leadership-in-engineering',
-            'Technical Resourcing'                                 => 'technical-resourcing',
+        'areas'   => array(
+            'Engineering Graduate Development Programme (EGDP)',
+            'Managed Services',
+            'Leadership in Engineering Advancement Programme (LEAP)',
+            'Technical Resourcing',
         ),
     ),
 );
 
-// Colour treatment per card theme: image overlay, border, body copy, "Explore" label, pills.
+// Colour treatment per card theme: image overlay, border, body copy, "Key areas" label, tags.
 $themes = array(
     'blue' => array(
         'overlay' => 'bg-[linear-gradient(180deg,rgba(23,77,199,0.6)_0%,rgba(23,77,199,0.85)_55%,rgba(23,77,199,1)_100%)]',
         'border'  => 'border-sky-blue/30 hover:outline-sky-blue',
         'text'    => 'text-viscar-blue',
         'label'   => 'text-viscar-blue',
-        'pill'    => 'border-viscar-blue text-viscar-blue hover:bg-viscar-blue hover:text-white',
+        'tag'     => 'bg-sky-blue/15 text-viscar-blue',
     ),
     'red' => array(
         'overlay' => 'bg-[linear-gradient(180deg,rgba(235,39,43,0.3)_0%,rgba(235,39,43,0.75)_55%,rgba(225,30,35,1)_100%)]',
         'border'  => 'border-light-red/30 hover:outline-light-red',
         'text'    => 'text-viscar-red',
         'label'   => 'text-viscar-red',
-        'pill'    => 'border-viscar-red text-viscar-red hover:bg-viscar-red hover:text-white',
+        'tag'     => 'bg-light-red/15 text-dark-red',
     ),
 );
 
-$capability_url = function ($slug) {
-    $page = get_page_by_path($slug);
-    return $page ? get_permalink($page) : '#';
-};
-
-$render_card = function ($card, $i) use ($theme_img, $themes, $capability_url) {
+$render_card = function ($card, $i) use ($theme_img, $themes) {
     $t = $themes[$card['theme']];
     // Below lg the columns flatten into one list, so each card restores its reading order.
     // At lg each column still holds its cards in ascending order, so no reset is needed.
@@ -104,12 +98,10 @@ $render_card = function ($card, $i) use ($theme_img, $themes, $capability_url) {
         </div>
         <div class="px-7 py-8">
             <p class="m-0 text-lg font-medium leading-[1.08] <?php echo $t['text']; ?>"><?php echo $card['text']; ?></p>
-            <h5 class="mt-8 font-bold <?php echo $t['label']; ?>">Explore</h5>
-            <ul class="mt-3.5 grid gap-4 sm:grid-cols-2">
-                <?php foreach ($card['explore'] as $label => $slug) : ?>
-                    <li class="list-none">
-                        <a class="inline-block rounded-full border px-4 py-2 text-sm font-medium leading-none transition-colors <?php echo $t['pill']; ?>" href="<?php echo esc_url($capability_url($slug)); ?>"><?php echo $label; ?></a>
-                    </li>
+            <h5 class="mt-8 font-bold <?php echo $t['label']; ?>">Key areas</h5>
+            <ul class="mt-3.5 flex list-none flex-wrap gap-2">
+                <?php foreach ($card['areas'] as $area) : ?>
+                    <li class="rounded-md px-2.5 py-1.5 text-sm font-medium leading-tight <?php echo $t['tag']; ?>"><?php echo $area; ?></li>
                 <?php endforeach; ?>
             </ul>
         </div>
