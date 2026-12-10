@@ -13,7 +13,7 @@ $heading_colour = 'text-[#1d1f5e]';
 /*
  * Solution tabs. Each tab has a photo (sticky beside the content from lg) and
  * a list of groups. A group can have:
- * - 'text'    — a paragraph 
+ * - 'text'    — a paragraph, or an array of paragraphs
  * - 'items'   — numbered entries (title, optional text, optional 'link' for a "View Training" button)
  * - 'bullets' — a bulleted list
  * Tabs other than the first hold placeholder copy until the content arrives.
@@ -189,9 +189,11 @@ foreach ($solutions as $i => $solution) {
                         <?php foreach ($solution['groups'] as $g => $group) : ?>
                             <h4 class="text-center font-bold leading-tight <?php echo ($g ? 'mt-10 ' : '') . $heading_colour; ?>"><?php echo esc_html($group['title']); ?></h4>
 
-                            <?php if (!empty($group['text'])) : ?>
-                                <p class="mt-5 mb-0"><?php echo wp_kses($group['text'], array('strong' => array())); ?></p>
-                            <?php endif; ?>
+                            <?php if (!empty($group['text'])) :
+                                foreach ((array) $group['text'] as $p => $paragraph) : ?>
+                                    <p class="<?php echo $p ? 'mt-4' : 'mt-5'; ?> mb-0"><?php echo wp_kses($paragraph, array('strong' => array())); ?></p>
+                            <?php endforeach;
+                            endif; ?>
 
                             <?php if (!empty($group['items'])) : ?>
                                 <ol class="mt-6 list-none space-y-6 p-0">
