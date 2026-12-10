@@ -14,7 +14,7 @@ $heading_colour = 'text-[#1d1f5e]';
  * Solution tabs. Each tab has a photo (sticky beside the content from lg) and
  * a list of groups. A group can have:
  * - 'text'    — a paragraph, or an array of paragraphs
- * - 'items'   — numbered entries (title, optional text, optional 'link' for a "View Training" button)
+ * - 'items'   — numbered entries (title, optional 'duration' shown on its own line under the title, optional text, optional 'link' for a "View Training" button)
  * - 'bullets' — a bulleted list
  * Tabs other than the first hold placeholder copy until the content arrives.
  */
@@ -247,7 +247,7 @@ foreach ($solutions as $i => $solution) {
                                 <ol class="mt-6 list-none space-y-6 p-0">
                                     <?php foreach ($group['items'] as $n => $item) : ?>
                                         <li>
-                                            <h5 class="font-bold leading-tight text-[#1a47c7]"><?php echo ($n + 1) . '. ' . esc_html($item['title']); ?></h5>
+                                            <h5 class="font-bold leading-tight text-[#1a47c7]"><?php echo ($n + 1) . '. ' . esc_html($item['title']); ?><?php if (!empty($item['duration'])) : ?><span class="block">(<?php echo esc_html($item['duration']); ?>)</span><?php endif; ?></h5>
                                             <?php if (!empty($item['text'])) : ?>
                                                 <p class="mt-2 mb-0"><?php echo esc_html($item['text']); ?></p>
                                             <?php endif; ?>
