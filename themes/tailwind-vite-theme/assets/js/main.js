@@ -127,6 +127,32 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  /* Capability pages: solution tabs (ARIA tabs; arrow keys move between them) */
+  document.querySelectorAll("[data-solution-tabs]").forEach((tabList) => {
+    const tabs = Array.from(tabList.querySelectorAll('[role="tab"]'));
+
+    const select = (tab) => {
+      tabs.forEach((item) => {
+        const current = item === tab;
+        item.setAttribute("aria-selected", current ? "true" : "false");
+        item.tabIndex = current ? 0 : -1;
+        const panel = document.getElementById(item.getAttribute("aria-controls"));
+        if (panel) panel.classList.toggle("hidden", !current);
+      });
+    };
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => select(tab));
+      tab.addEventListener("keydown", (event) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+        if (!step) return;
+        const next = tabs[(i + step + tabs.length) % tabs.length];
+        select(next);
+        next.focus();
+      });
+    });
+  });
+
   /* Courses archive: category tabs */
   document.querySelectorAll("[data-course-tabs]").forEach((tabNav) => {
     const tabs = tabNav.querySelectorAll("li[data-category]");
