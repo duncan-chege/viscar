@@ -49,7 +49,7 @@ $areas = array(
 
 <?php get_template_part('template-parts/breadcrumb-bar'); ?>
 
-<?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Safety In<br>Engineering')); ?>
+<?php get_template_part('template-parts/circuit-hero'); ?>
 
 <section class="mx-auto grid max-w-360 items-center gap-10 px-8 py-15 lg:grid-cols-[minmax(0,1fr)_618px] lg:pt-25 lg:pl-11.5">
     <div class="max-w-162 text-lg font-medium leading-[1.05] text-viscar-red">
