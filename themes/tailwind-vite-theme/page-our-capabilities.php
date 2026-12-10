@@ -70,14 +70,14 @@ $capabilities = array(
 $themes = array(
     'blue' => array(
         'overlay' => 'bg-[linear-gradient(180deg,rgba(23,77,199,0.6)_0%,rgba(23,77,199,0.85)_55%,rgba(23,77,199,1)_100%)]',
-        'border'  => 'border-sky-blue',
+        'border'  => 'border-sky-blue/30 hover:outline-sky-blue',
         'text'    => 'text-viscar-blue',
         'label'   => 'text-viscar-blue',
         'pill'    => 'border-viscar-blue text-viscar-blue hover:bg-viscar-blue hover:text-white',
     ),
     'red' => array(
         'overlay' => 'bg-[linear-gradient(180deg,rgba(235,39,43,0.3)_0%,rgba(235,39,43,0.75)_55%,rgba(225,30,35,1)_100%)]',
-        'border'  => 'border-light-red',
+        'border'  => 'border-light-red/30 hover:outline-light-red',
         'text'    => 'text-viscar-red',
         'label'   => 'text-viscar-red',
         'pill'    => 'border-viscar-red text-viscar-red hover:bg-viscar-red hover:text-white',
@@ -95,7 +95,8 @@ $render_card = function ($card, $i) use ($theme_img, $themes, $capability_url) {
     // At lg each column still holds its cards in ascending order, so no reset is needed.
     $order = array('order-1', 'order-2', 'order-3', 'order-4');
     ?>
-    <article class="w-full border bg-white <?php echo $t['border'] . ' ' . $order[$i]; ?>">
+    <?php /* Hover edge: a 2px outline drawn inside the card over its 1px border. Outlines take no layout space, so nothing shifts; its colour fades in from transparent. */ ?>
+    <article class="w-full cursor-pointer border bg-white outline-2 -outline-offset-2 outline-transparent transition-colors duration-300 <?php echo $t['border'] . ' ' . $order[$i]; ?>">
         <div class="relative aspect-603/464 overflow-hidden">
             <img class="absolute inset-0 h-full w-full object-cover" src="<?php echo $theme_img . $card['image']; ?>" alt="" loading="lazy">
             <span class="absolute inset-0 <?php echo $t['overlay']; ?>" aria-hidden="true"></span>
