@@ -20,7 +20,7 @@ $industries = array(
 
 <?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Industries We Serve')); ?>
 
-<section class="px-8 pt-4 pb-20 md:pt-12 md:pb-34 lg:pt-21">
+<section class="px-8 pt-4 pb-20 md:pt-12 md:pb-34 lg:pt-16">
     <p class="mx-auto mb-0 max-w-240 text-center text-[1.1rem] leading-[1.3] font-bold text-viscar-blue md:text-[1.25rem] md:leading-[1.05]">Viscar has delivered training, consultancy, projects and managed services across a range of industry verticals for government, non-governmental and private-sector clients across Eastern and Central Africa.</p>
 
     <?php /* 1 card per row on mobile, 2 from sm, 3 from md, 4 from lg. */ ?>

@@ -64,7 +64,7 @@ $reasons = array(
 
 <?php get_template_part('template-parts/circuit-hero'); ?>
 
-<section class="mx-auto grid max-w-360 grid-cols-1 items-start justify-between gap-12 px-8 pt-12 pb-24 lg:grid-cols-[minmax(0,615px)_minmax(0,674px)] lg:pt-21 lg:pr-12 lg:pb-36 lg:pl-11.5">
+<section class="mx-auto grid max-w-360 grid-cols-1 items-start justify-between gap-12 px-8 pt-12 pb-24 lg:grid-cols-[minmax(0,615px)_minmax(0,674px)] lg:pt-16 lg:pr-12 lg:pb-36 lg:pt-12">
     <div>
         <h2 class="<?php echo $section_title; ?>">Our Origins</h2>
         <div class="mt-6 md:mt-10 [&_p+p]:mt-[1.35rem] <?php echo $copy; ?>"><?php the_content(); ?></div>
@@ -125,7 +125,7 @@ $reasons = array(
     <div id="tab-content" class="mt-7 max-w-160 md:mt-11 md:min-h-60 [&_p+p]:mt-[1.35rem] <?php echo $copy; ?>">
         <?php $first = true;
         foreach ($journey as $year => $paragraphs) : ?>
-            <div id="year-<?php echo esc_attr($year); ?>"<?php echo $first ? '' : ' class="hidden"'; ?>>
+            <div id="year-<?php echo esc_attr($year); ?>" <?php echo $first ? '' : ' class="hidden"'; ?>>
                 <?php foreach ($paragraphs as $paragraph) : ?>
                     <p><?php echo wp_kses_post($paragraph); ?></p>
                 <?php endforeach; ?>

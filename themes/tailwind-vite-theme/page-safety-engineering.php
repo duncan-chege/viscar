@@ -51,7 +51,7 @@ $areas = array(
 
 <?php get_template_part('template-parts/circuit-hero'); ?>
 
-<section class="mx-auto grid max-w-360 items-center gap-10 px-8 py-15 lg:grid-cols-[minmax(0,1fr)_618px] lg:pt-25 lg:pl-11.5">
+<section class="mx-auto grid max-w-360 items-center gap-10 px-8 py-15 lg:grid-cols-[minmax(0,1fr)_618px] lg:pt-25 lg:pt-12">
     <div class="max-w-162 text-lg font-medium leading-[1.05] text-viscar-red">
         <p class="m-0"><strong>Mandate</strong>: To champion a Zero Harm culture across engineering operations by building safety competence, verifying compliance, and supplying systems and equipment that protect people and assets.</p>
         <p class="mt-11 mb-0"><strong>Value proposition</strong>: Viscar supports clients through safety training, audits, and consultancy, and by supplying or installing relevant safety equipment to address identified gaps.</p>

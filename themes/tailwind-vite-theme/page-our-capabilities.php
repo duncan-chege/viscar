@@ -97,7 +97,7 @@ $render_card = function ($card, $i) use ($theme_img, $themes) {
     $order = array('order-1', 'order-2', 'order-3', 'order-4');
     $page  = get_page_by_path($card['slug']);
     $url   = $page ? get_permalink($page) : '';
-    ?>
+?>
     <?php /* Hover/focus edge (linked cards only): a 2px outline drawn inside the card over its 1px border. Outlines take no layout space, so nothing shifts; its colour fades in from transparent. */ ?>
     <article class="relative w-full border bg-white outline-2 -outline-offset-2 outline-transparent transition-colors duration-300 <?php echo $t['border'] . ' ' . $order[$i] . ($url ? ' ' . $t['hover'] : ''); ?>">
         <?php /* Photo, tint and title stacked in one grid cell. The box is deliberately not positioned, so the title link's overlay (below) stretches over the whole card rather than just the photo. */ ?>
@@ -123,7 +123,7 @@ $render_card = function ($card, $i) use ($theme_img, $themes) {
             </ul>
         </div>
     </article>
-    <?php
+<?php
 };
 ?>
 
@@ -138,7 +138,7 @@ $render_card = function ($card, $i) use ($theme_img, $themes) {
             }
         } ?>
     </div>
-    <div class="contents lg:grid lg:gap-30 lg:pt-34">
+    <div class="contents lg:grid lg:gap-30 lg:pt-16">
         <?php foreach ($capabilities as $i => $card) {
             if ($i % 2 === 1) {
                 $render_card($card, $i);

@@ -57,7 +57,7 @@ $wide_area = array(
 
 <?php get_template_part('template-parts/circuit-hero'); ?>
 
-<section class="mx-auto grid max-w-360 items-center gap-10 px-8 py-15 lg:grid-cols-[minmax(0,1fr)_618px] lg:pt-25 lg:pl-11.5">
+<section class="mx-auto grid max-w-360 items-center gap-10 px-8 py-15 lg:grid-cols-[minmax(0,1fr)_618px] lg:pt-16 lg:pl-11">
     <div class="max-w-162 text-lg font-medium leading-[1.05] <?php echo $heading_colour; ?>">
         <p class="m-0"><strong>Mandate:</strong> To empower organisations and professionals to harness ICT and digital technologies as a driving force for innovative, inclusive and sustainable growth.</p>
         <p class="mt-11 mb-0"><strong>Value proposition</strong>: Viscar brings together telecommunications infrastructure, data centre and cloud expertise, cybersecurity and emerging technology capabilities to support interconnected ICT needs.</p>
