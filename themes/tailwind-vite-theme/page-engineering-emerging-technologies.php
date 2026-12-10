@@ -189,7 +189,55 @@ $solutions = array(
             ),
         ),
     ),
-    array('id' => 'fluid-power', 'label' => 'Fluid Power'),
+    array(
+        'id'     => 'fluid-power',
+        'label'  => 'Fluid Power',
+        'image'  => 'engineering-emerging-fluid-power.webp',
+        'alt'    => 'Temperature gauges, valves and a circulation pump on a pipework manifold',
+        'groups' => array(
+            array(
+                'title' => 'Solution Overview',
+                'text'  => 'Specialized industrial hydraulics, electro-hydraulics, pneumatics, and electro-pneumatics engineering solutions supporting heavy manufacturing, marine/port handling, energy, and mobile machinery.',
+            ),
+            array(
+                'title' => 'Training Programmes',
+                'items' => array(
+                    array(
+                        'title'    => 'Hydraulics and Electro-Hydraulics Training',
+                        'duration' => '4 weeks / 40 hours, Hybrid',
+                        'text'     => 'Comprehensive training on pumps, directional/proportional valves, cylinders, accumulators, circuit schematic interpretation, and electro-hydraulic control design using Festo FluidSIM software and electro-hydraulic training rigs.',
+                        'link'     => $courses,
+                    ),
+                    array(
+                        'title' => 'Pneumatics and Electro-Pneumatics Training',
+                        'text'  => 'Practical mastery of compressed-air preparation, pneumatic actuators, valve manifolds, electro-pneumatic sequencing, and PLC-integrated pneumatic circuits using didactic simulation benches',
+                        'link'  => $courses,
+                    ),
+                ),
+            ),
+            array(
+                'title' => 'Technical Support Services (Repairs & Maintenance & Equipment Upgrade)',
+                'items' => array(
+                    array(
+                        'title' => 'Repairs & Preventive Maintenance',
+                        'text'  => 'Fault diagnosis, hydraulic pump/valve/cylinder repair and replacement, pressure/flow testing, hose and seal management, and contamination control',
+                    ),
+                    array(
+                        'title' => 'Equipment & System Upgrades',
+                        'text'  => 'Conversion of manual hydraulic/pneumatic circuits to automated electro-hydraulic/electro-pneumatic control, power-pack refurbishment, and proportional control upgrades',
+                    ),
+                ),
+            ),
+            array(
+                'title' => 'Advisory & Audit',
+                'text'  => 'Hydraulic and pneumatic circuit audits, compressed-air leak and efficiency assessments, failure diagnostics, and spare-parts criticality profiling',
+            ),
+            array(
+                'title' => 'Engineering Projects',
+                'text'  => 'Design, assembly, installation, flushing, testing, and commissioning of industrial hydraulic power units (HPUs), pneumatic actuation systems, electro-hydraulic control skids, and custom fluid-power didactic training benches for TVETs and universities',
+            ),
+        ),
+    ),
     array('id' => 'leap', 'label' => 'LEAP'),
 );
 
