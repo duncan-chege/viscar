@@ -50,13 +50,7 @@ layer(vendor);
   --color-link: #485fc7;
   --color-border: #dbdbdb; */
 
-  /* Brand gradient used by hero sections and title underlines */
-  --gradient-brand: linear-gradient(
-    59deg,
-    rgba(235, 39, 43, 1) 0%,
-    rgba(172, 47, 19, 1) 35%,
-    rgba(20, 52, 177, 1) 100%
-  );
+  /* Brand gradient used by title underlines */
   --gradient-brand-line: linear-gradient(
     0.25turn,
     rgba(235, 39, 43, 1) 0%,
@@ -1187,35 +1181,6 @@ layer(vendor);
     display: flex;
     justify-content: center;
     align-items: center;
-  }
-
-  /* PAGE HERO */
-  .page-hero-section {
-    background: rgb(235, 39, 43);
-    background: var(--gradient-brand);
-    height: 43vh;
-    position: relative;
-
-    @media (max-width: 1024px) {
-      height: 20vh;
-    }
-  }
-
-  .page-hero-section > img {
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-
-    @media (max-width: 1024px) {
-      bottom: -2px;
-    }
-  }
-
-  .page-hero-section > h1 {
-    text-align: center;
-    padding-top: 1.5em;
-    color: #fff;
-    text-transform: capitalize;
   }
 
   /* Content sections shared by the solution and service pages */
