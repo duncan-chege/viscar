@@ -2384,22 +2384,6 @@ layer(vendor);
     }
   }
 
-  .vertical-subscribe {
-    padding: 1em 0;
-    background-color: var(--color-viscar-blue);
-    color: #fff;
-    position: sticky;
-    top: 0;
-  }
-
-  .vertical-subscribe * {
-    text-align: center;
-  }
-
-  .vertical-subscribe h3 {
-    font-weight: 900;
-  }
-
   .back-to-solution,
   .course-contact {
     background: #fff;
@@ -2895,30 +2879,6 @@ layer(vendor);
     height: 100%;
     width: 100%;
     position: absolute;
-  }
-
-  /* SUBSCRIBE SECTION */
-  .subscribe-section {
-    background-color: var(--color-viscar-blue);
-    padding: 3em;
-
-    @media (max-width: 1024px) {
-      padding: 1.2em;
-
-      & * {
-        text-align: center;
-      }
-    }
-  }
-
-  .subscribe-section h2,
-  .subscribe-section p {
-    color: #fff;
-  }
-
-  .submit-btn {
-    text-align: center;
-    margin: 1.5em;
   }
 
   /* TELECOMMUNICATIONS */
@@ -3613,7 +3573,7 @@ layer(vendor);
 /* ========================================================================
    PLUGIN INTEGRATIONS
    Kept outside the cascade layers on purpose: these style markup printed by
-   plugins (MC4WP, Zoho CRM) whose own stylesheets are unlayered, so these
+   plugins (Zoho CRM) whose own stylesheets are unlayered, so these
    rules must compete with them on specificity, as they did before.
    ======================================================================== */
 
@@ -3622,83 +3582,6 @@ layer(vendor);
    like .wp-block-image still win. */
 :where(figure) {
   margin: 0;
-}
-
-/* MC4WP newsletter form */
-.mail-form {
-  font-size: 1em;
-  color: #fff;
-  display: flex;
-  margin: 2em 0 0;
-}
-
-.mail-form label {
-  padding-left: 1em;
-  display: block;
-  text-align: end;
-}
-
-.mail-form input[type="email"],
-.mail-form input[type="text"] {
-  margin-left: 1em;
-  padding: 0.5em 1em;
-  font-size: 1em;
-  background-color: #ddecff;
-  border: none;
-  color: var(--color-viscar-blue);
-  outline: none;
-}
-
-.submit-btn input[type="submit"] {
-  cursor: pointer;
-  padding: 10px 15px;
-  color: #fff;
-  background-color: var(--color-viscar-red);
-  border-radius: 5px;
-  font-size: 1em;
-  border: none;
-  outline: none;
-}
-
-.submit-btn input[type="submit"]:hover {
-  background-color: #fff;
-  color: var(--color-viscar-blue);
-}
-
-.vertical-subscribe .mail-form {
-  display: block;
-  color: #fff;
-  margin: 1em 0;
-}
-
-.vertical-subscribe .mail-form input[type="email"],
-.vertical-subscribe .mail-form input[type="text"] {
-  margin: 0 0 10px;
-  width: 80%;
-}
-
-.vertical-subscribe .mail-form label {
-  text-align: center;
-  padding: 0 0 10px 0;
-}
-
-@media (min-width: 320px) and (max-width: 767px) {
-  .mail-form {
-    flex-wrap: wrap;
-    margin: 0;
-  }
-
-  .mail-form input[type="email"],
-  .mail-form input[type="text"] {
-    width: 100%;
-    margin: 10px 0;
-  }
-}
-
-@media (max-width: 1024px) {
-  .mail-form h2 {
-    text-align: center;
-  }
 }
 
 /* Zoho CRM web form in the course enrolment popup. !important is needed to beat Zoho's injected/inline styles. */
