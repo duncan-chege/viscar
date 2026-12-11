@@ -638,7 +638,7 @@ layer(vendor);
     width: 0.625em;
     height: 0.625em;
     margin-top: -0.375em;
-    border: 3px solid transparent;
+    border: 2px solid transparent;
     border-color: var(--color-link);
     border-radius: 2px;
     border-right: 0;
@@ -3258,15 +3258,6 @@ layer(vendor);
 
   footer a:hover {
     color: var(--color-sky-blue);
-  }
-
-  .developer {
-    color: var(--color-sky-blue);
-    font-size: 14px;
-  }
-
-  .developer a:hover {
-    color: #fff;
   }
 
   .regional-sites a {
