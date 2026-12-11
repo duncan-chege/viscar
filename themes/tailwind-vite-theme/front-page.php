@@ -410,7 +410,7 @@ $up_trainings = new WP_Query(array(
             <h2 class="text-[1.6rem] font-extrabold leading-[1.2] md:text-[2.3rem]">Let’s Build What Comes Next</h2>
             <p class="mt-5 max-w-125 text-[1.125rem] font-medium leading-[1.33] md:mt-12.5 md:pl-1">Have an engineering, technology, safety, training or technical resourcing need? Get in touch with Viscar to discuss how we can work together.</p>
         </div>
-        <a href="<?php echo $home; ?>contact-us" class="btn relative mt-2 shrink-0 [--btn-padding:0.5625rem_0.75rem] hover:bg-white hover:text-viscar-blue md:mt-18.25">Make an Enquiry</a>
+        <a href="<?php echo $home; ?>contacts" class="btn relative mt-2 shrink-0 [--btn-padding:0.5625rem_0.75rem] hover:bg-white hover:text-viscar-blue md:mt-18.25">Make an Enquiry</a>
     </div>
 </section>
 
