@@ -76,7 +76,7 @@
         </div>
     </div>
 
-    <a class="developer" href="https://visualsnare.com" target="_blank">Made By Visualsnare</a>
+    <a class="text-sm text-white hover:text-white/60" href="https://visualsnare.com" target="_blank">Made By Visualsnare</a>
 </footer>
 
 <?php wp_footer(); ?>
