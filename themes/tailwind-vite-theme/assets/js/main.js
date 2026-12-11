@@ -94,23 +94,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  /* Home page: partner logo rotation */
-  const firstRow = document.getElementById("first-row");
-  const secondRow = document.getElementById("second-row");
-  if (firstRow && secondRow) {
-    const columns = firstRow.getElementsByClassName("grid-column");
-    let currentIndex = 0;
-
-    setInterval(() => {
-      const column = columns[currentIndex];
-      if (!column) return;
-      secondRow.appendChild(column.cloneNode(true));
-      firstRow.removeChild(column);
-      currentIndex++;
-      if (currentIndex >= columns.length) currentIndex = 0;
-    }, 300000);
-  }
-
   /* About page: milestone tabs */
   document.querySelectorAll("[data-tabs]").forEach((tabNav) => {
     const tabs = tabNav.querySelectorAll("li[data-target]");
