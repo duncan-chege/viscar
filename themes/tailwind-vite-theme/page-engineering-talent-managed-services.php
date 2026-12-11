@@ -7,7 +7,7 @@ get_header();
 $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
 
 // Heading colour used in the specialist areas section.
-$heading_colour = 'text-[#2a1416]';
+$heading_colour = 'text-stone-900';
 
 /*
  * Line icons (24×24, stroke = currentColor), drawn inside the red icon tiles.
