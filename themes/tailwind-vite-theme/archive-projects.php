@@ -6,13 +6,7 @@
 
 
 
-<div class="page-hero-section">
-
-    <h1> Projects </h1>
-
-    <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/header-vector.svg">
-
-</div>
+<?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Projects')); ?>
 
 
 

@@ -1,9 +1,6 @@
 <?php get_header(); ?>
 
-<div class="page-hero-section">
-    <h1> Page Doesn't Exist </h1>
-    <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/header-vector.svg">
-</div>
+<?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Page Doesn’t Exist')); ?>
 
 <div class="error-section">
     <div class="flex flex-wrap-reverse -mx-3 -mt-3 mb-3 last:-mb-3">
