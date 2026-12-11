@@ -77,15 +77,6 @@
 
         </div>
 
-        <div class="grow shrink basis-0 lg:flex-none lg:w-1/2 md:flex-none md:w-full p-3">
-
-            <p class="m-0">Fill this form so we get an idea of how we can help you</p>
-
-            <div class="contact-form">
-                <?php echo do_shortcode("[forminator_form id='426']"); ?>
-            </div>
-        </div>
-
     </div>
 
 </div>
