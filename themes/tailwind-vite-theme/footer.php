@@ -7,7 +7,6 @@
                 <li> <a href="https://www.linkedin.com/company/viscar-industrial-capacity/jobs/" target="_blank">
                         Careers </a> </li>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>projects"> Projects </a> </li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>verify-certificate.php"> Verify Certificate </a> </li>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>data-protection-policy"> Data Protection Policy </a> </li>
 
             </ul>
