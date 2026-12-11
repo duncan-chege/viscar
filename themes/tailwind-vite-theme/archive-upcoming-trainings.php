@@ -61,8 +61,4 @@ wp_reset_postdata();
 ?>
 </div>
 
-<div class="subscribe-section">
-    <?php get_template_part('template-parts/subscription-section'); ?>
-</div>
-
 <?php get_footer(); ?>
