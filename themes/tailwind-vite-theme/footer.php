@@ -1,18 +1,7 @@
 <footer class="site-footer">
 
-    <div class="links-block md:flex flex-wrap -mx-3 -mt-3 mb-3 last:-mb-3">
-        <div class="grow shrink basis-0 lg:flex-none lg:w-1/4 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
-            <h4>Our Solutions</h4>
-            <ul>
-                <li> <a href="<?php echo esc_url(home_url('/')); ?>digital-transformation"> Digital Transformation </a> </li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>industrial-automation"> Industrial Automation </a> </li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>process-optimization"> Process Optimization </a> </li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>safety-in-engineering"> Safety in Engineering </a> </li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>leadership-in-engineering"> Leadership in Engineering </a> </li>
-            </ul>
-        </div>
-
-        <div class="grow shrink basis-0 lg:flex-none lg:w-1/4 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
+    <div class="links-block md:flex flex-wrap mb-3">
+        <div class="grow shrink basis-0 lg:flex-none lg:w-1/3 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
             <h4>Extra Links</h4>
             <ul>
                 <li> <a href="https://www.linkedin.com/company/viscar-industrial-capacity/jobs/" target="_blank">
@@ -24,7 +13,7 @@
             </ul>
         </div>
 
-        <div class="grow shrink basis-0 lg:flex-none lg:w-1/4 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
+        <div class="grow shrink basis-0 lg:flex-none lg:w-1/3 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
 
             <h4>Contact Us</h4>
 
@@ -45,7 +34,7 @@
 
         </div>
 
-        <div class="grow shrink basis-0 lg:flex-none lg:w-1/4 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
+        <div class="grow shrink basis-0 lg:flex-none lg:w-1/3 md:flex-none md:w-1/3 max-md:flex-none max-md:w-full p-3">
 
             <h4 class="pb-4"> Connect With Us </h4>
 
