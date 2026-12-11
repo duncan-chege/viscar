@@ -1,9 +1,6 @@
 <?php get_header() ?>
 
-<div class="page-hero-section">
-    <h1> Our Courses </h1>
-    <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/header-vector.svg">
-</div>
+<?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Our Courses')); ?>
 
 <div class="md:flex -mx-3 -mt-3 mb-3 last:-mb-3">
     <div class="grow shrink basis-0 lg:flex-none lg:w-2/3 lg:ml-[16.6667%] p-3">
