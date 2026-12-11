@@ -350,52 +350,39 @@ $up_trainings = new WP_Query(array(
 </section>
 
 <section class="p-8 md:pt-27.5 md:pb-0">
-    <h2 class="pb-12.5 <?php echo $section_title; ?>">Our Clients &amp; Partners</h2>
+    <h2 class="<?php echo $section_title; ?>">Our Clients &amp; Partners</h2>
     <?php
-    if (have_posts()) :
-        while (have_posts()) : the_post();
-            $images = viscar_field('images');
-            if (!empty($images) && is_array($images)):
+    // Logos come from the page's "images" field. Each one's alt text is taken from its Media Library entry, when it has one.
+    $logos = array();
+    foreach ((array) viscar_field('images', get_option('page_on_front')) as $image) {
+        if (empty($image['logo_image'])) {
+            continue;
+        }
+        $attachment_id = attachment_url_to_postid($image['logo_image']);
+        $logos[] = array(
+            'src' => $image['logo_image'],
+            'alt' => $attachment_id ? get_post_meta($attachment_id, '_wp_attachment_image_alt', true) : '',
+        );
+    }
     ?>
-                <div class="grid-container">
-                    <div class="grid-wrapper">
-                        <div class="grid-row" id="first-row">
-                            <?php
-                            $totalImages = count($images);
-                            $maxIndex = ($totalImages * 2) - 1;
-                            for ($i = 0; $i < $maxIndex; $i++):
-                                $imageIndex = $i % $totalImages;
-                                if ($i % 2 === 0):
-                            ?>
-                                    <div class="grid-column">
-                                        <div class="image-container">
-                                            <img class="max-h-25 object-contain" src="<?php echo esc_url($images[$imageIndex]['logo_image']); ?>" alt="">
-                                        </div>
-                                    </div>
-                            <?php endif;
-                            endfor; ?>
-                        </div>
-                        <div class="grid-row" id="second-row">
-                            <?php
-                            for ($i = 0; $i < $maxIndex; $i++):
-                                $imageIndex = $i % $totalImages;
-                                if ($i % 2 !== 0):
-                            ?>
-                                    <div class="grid-column">
-                                        <div class="image-container">
-                                            <img class="max-h-25 object-contain" src="<?php echo esc_url($images[$imageIndex]['logo_image']); ?>" alt="">
-                                        </div>
-                                    </div>
-                            <?php endif;
-                            endfor; ?>
-                        </div>
-                    </div>
+    <?php if ($logos) : ?>
+        <?php /* Two endless rows: each holds its logos twice and slides by one copy (keyframes: marquee in input.css), so the loop has no seam. Reduced-motion visitors get still, wrapped rows. */ ?>
+        <div class="mt-10 space-y-8 overflow-hidden mask-x-from-90% md:mt-14 md:space-y-12">
+            <?php foreach (array_chunk($logos, (int) ceil(count($logos) / 2)) as $row) : ?>
+                <div class="flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:w-auto motion-reduce:animate-none">
+                    <?php foreach (array(false, true) as $copy) : ?>
+                        <ul class="flex shrink-0 list-none items-center motion-reduce:shrink motion-reduce:flex-wrap motion-reduce:justify-center <?php echo $copy ? 'motion-reduce:hidden' : ''; ?>" <?php echo $copy ? 'aria-hidden="true"' : ''; ?>>
+                            <?php foreach ($row as $logo) : ?>
+                                <li class="px-6 md:px-10">
+                                    <img class="h-14 w-auto max-w-60 object-contain md:h-20" src="<?php echo esc_url($logo['src']); ?>" alt="<?php echo $copy ? '' : esc_attr($logo['alt']); ?>" loading="lazy">
+                                </li>
+                            <?php endforeach; ?>
+                        </ul>
+                    <?php endforeach; ?>
                 </div>
-    <?php
-            endif;
-        endwhile;
-    endif;
-    ?>
+            <?php endforeach; ?>
+        </div>
+    <?php endif; ?>
 </section>
 
 <?php /* The CTA overlaps the top of the footer; `.home .site-footer` in input.css adds the matching footer padding. */ ?>
