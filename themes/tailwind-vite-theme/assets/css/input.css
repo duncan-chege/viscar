@@ -54,7 +54,6 @@ layer(vendor);
   );
 
   --animate-scroll-text: scroll-text 10s linear infinite;
-  --animate-logo-slide: logo-slide 25s linear infinite;
   --animate-marquee: marquee 60s linear infinite;
   --animate-loader-line: loader-line 1s linear infinite;
   --animate-title-gradient: title-gradient 6s ease-in-out infinite;
@@ -76,15 +75,6 @@ layer(vendor);
     }
     to {
       transform: translate3d(-100%, 0, 0);
-    }
-  }
-
-  @keyframes logo-slide {
-    0% {
-      transform: translateX(0%);
-    }
-    100% {
-      transform: translateX(-100%);
     }
   }
 
@@ -1152,41 +1142,6 @@ layer(vendor);
     padding-top: 1em;
     text-align: left;
     font-size: 15px;
-  }
-
-  /* Partner logos */
-  .grid-container {
-    overflow: hidden;
-  }
-
-  .grid-row {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .grid-wrapper {
-    display: flex;
-    flex-wrap: wrap;
-    animation: var(--animate-logo-slide);
-    animation-timing-function: linear;
-    animation-delay: 0s;
-  }
-
-  .grid-column {
-    flex: 0 0 20%;
-    padding: 5px;
-    box-sizing: border-box;
-
-    @media (min-width: 320px) and (max-width: 767px) {
-      flex: 0 0 40%;
-    }
-  }
-
-  .image-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
   }
 
   /* Content sections shared by the solution and service pages */
