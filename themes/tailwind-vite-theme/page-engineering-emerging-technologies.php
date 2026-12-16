@@ -7,8 +7,8 @@ get_header();
 $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
 $home      = esc_url(home_url('/'));
 
-// Navy used for the intro copy and the group headings.
-$heading_colour = 'text-[#1d1f5e]';
+// Brand blue used for the intro copy and the group headings.
+$heading_colour = 'text-viscar-blue';
 
 /*
  * Solution tabs. Each tab has a photo (sticky beside the content from lg) and
