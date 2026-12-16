@@ -3,9 +3,9 @@
 <div class="relative">
     <?php while (have_posts()) : the_post(); ?>
 
-        <h1 class="pt-9 pb-3 text-center capitalize text-viscar-blue after:mx-auto after:mt-5 after:block after:h-2 after:w-1/2 after:bg-(image:--gradient-brand-line) after:content-[''] lg:pt-12 lg:text-[2.4rem]"><?php the_title(); ?></h1>
+        <h1 class="lg:m-12 m-4 lg:text-[2.4rem] text-center capitalize text-viscar-blue after:mx-auto after:mt-5 after:block after:h-2 after:w-1/2 after:bg-(image:--gradient-brand-line) after:content-['']"><?php the_title(); ?></h1>
 
-        <div class="mx-5 mt-8 mb-3 md:mt-5 md:flex md:p-5 lg:mt-12 lg:mr-0 lg:ml-12 lg:py-0">
+        <div class="lg:m-12 m-4 md:flex md:p-5 ">
 
             <?php /* The poster and buttons stay in view while the content scrolls past (lg only). */ ?>
             <div class="flex-1 p-3 lg:sticky lg:top-0 lg:w-2/5 lg:flex-none lg:self-start">
