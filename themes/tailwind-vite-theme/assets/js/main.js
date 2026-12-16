@@ -136,29 +136,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  /* Courses archive: category tabs */
-  document.querySelectorAll("[data-course-tabs]").forEach((tabNav) => {
-    const tabs = tabNav.querySelectorAll("li[data-category]");
-    const cards = document.querySelectorAll(".courses-bloc .card-column");
-
-    const filterCourses = (category) => {
-      cards.forEach((card) => {
-        card.style.display = card.dataset.category === category ? "block" : "none";
-      });
-    };
-
-    const current = tabNav.querySelector("li.is-current") || tabs[0];
-    if (current) filterCourses(current.dataset.category);
-
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        tabs.forEach((item) => item.classList.remove("is-current"));
-        tab.classList.add("is-current");
-        filterCourses(tab.dataset.category);
-      });
-    });
-  });
-
   /* Articles page: category filter */
   document.querySelectorAll("[data-filter-menu]").forEach((menu) => {
     const label = menu.querySelector(".select-menu-button span");

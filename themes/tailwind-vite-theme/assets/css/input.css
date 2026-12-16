@@ -1636,8 +1636,7 @@ layer(vendor);
     margin: 3em 0 0;
   }
 
-  .articles-bloc,
-  .courses-bloc {
+  .articles-bloc {
     margin: 3em 10em;
   }
 
@@ -3197,20 +3196,6 @@ layer(vendor);
     margin-bottom: 0;
   }
 
-  .courses-bloc li a,
-  .courses-bloc li.is-current a {
-    color: var(--color-viscar-blue);
-    border: 2px solid;
-    border-radius: 10px;
-    padding: 5px 20px !important;
-    font-size: 1.1em;
-  }
-
-  .courses-bloc li.is-current a {
-    background-color: var(--color-viscar-blue);
-    color: #fff;
-  }
-
   .course-dates p,
   .upon-request p {
     margin: 0 0 0.2em 0 !important;
@@ -3400,8 +3385,7 @@ layer(vendor);
   }
 
   .articles-bloc,
-  .trainings-block,
-  .courses-bloc {
+  .trainings-block {
     @media (max-width: 1024px) {
       margin: 1.5em;
     }
