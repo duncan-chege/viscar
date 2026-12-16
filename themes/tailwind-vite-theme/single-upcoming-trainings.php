@@ -3,7 +3,7 @@
 <div class="relative">
     <?php while (have_posts()) : the_post(); ?>
 
-        <h2 class="pt-9 pb-3 text-center capitalize text-viscar-blue after:mx-auto after:mt-5 after:block after:h-2 after:w-1/2 after:bg-(image:--gradient-brand-line) after:content-[''] lg:pt-12"><?php the_title(); ?></h2>
+        <h1 class="pt-9 pb-3 text-center capitalize text-viscar-blue after:mx-auto after:mt-5 after:block after:h-2 after:w-1/2 after:bg-(image:--gradient-brand-line) after:content-[''] lg:pt-12 lg:text-[2.4rem]"><?php the_title(); ?></h1>
 
         <div class="mx-5 mt-8 mb-3 md:mt-5 md:flex md:p-5 lg:mt-12 lg:mr-0 lg:ml-12 lg:py-0">
 
