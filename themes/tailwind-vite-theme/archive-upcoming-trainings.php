@@ -1,4 +1,4 @@
-<?php 
+<?php
 
 /* Template Name: Upcoming Trainings Page */
 
@@ -8,57 +8,57 @@
 
 <?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Upcoming Trainings')); ?>
 
-<?php 
-    $args = array(
-        'post_type' => 'upcoming-trainings',
-    ); 
-    $upcoming = new WP_Query($args);
+<?php
+$args = array(
+    'post_type' => 'upcoming-trainings',
+);
+$upcoming = new WP_Query($args);
 ?>
 
-<div class="trainings-block">
+<div class="m-6 lg:mx-40 lg:my-12">
     <?php if ($upcoming->have_posts()) : ?>
 
-    <div class="md:flex flex-wrap -mx-3 -mt-3 mb-3 last:-mb-3">
-        <?php while ($upcoming->have_posts()) : $upcoming->the_post(); ?>
-        <div class="card-column grow shrink basis-0 lg:flex-none lg:w-1/3 md:flex-none md:w-1/2 max-md:flex-none max-md:w-full p-3">
-            <a href="<?php the_permalink(); ?>">
-                <div>
+        <div class="grid md:gap-10 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <?php while ($upcoming->have_posts()) : $upcoming->the_post(); ?>
+                <a class="group flex flex-col" href="<?php the_permalink(); ?>">
                     <?php if (has_post_thumbnail()) {
-                the_post_thumbnail();
-            } else { ?>
-                    <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/training-placeholder.png" alt="">
+                        the_post_thumbnail('post-thumbnail', array('class' => 'block h-62.5 w-full object-cover'));
+                    } else { ?>
+                        <img class="block h-62.5 w-full object-cover" src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/training-placeholder.png" alt="">
                     <?php } ?>
 
                     <?php
-            $start_date = viscar_format_date(viscar_field('start_date'));
-            $end_date = viscar_format_date(viscar_field('end_date'));
-            ?>
+                    $start_date = viscar_format_date(viscar_field('start_date'));
+                    $end_date = viscar_format_date(viscar_field('end_date'));
+                    ?>
 
-                    <div class="name-date">
-                        <h4 class="capitalize"><?php the_title(); ?></h4>
-                        <p>
-                            <?php echo esc_html($start_date); ?>
-                            <?php if ($end_date) { echo '- ' . esc_html($end_date); } ?>
-                        </p>
-                        <div><i class="bi bi-arrow-right" style="font-size: 1.2rem; color: #fff; font-weight: 900;"></i>
+                    <div class="flex min-h-32 grow flex-col shadow-[0_2px_5px_#d2d2d2]">
+                        <h5 class="py-2.5 pl-4 font-bold capitalize text-viscar-blue transition-colors duration-500 group-hover:text-viscar-red"><?php the_title(); ?></h5>
+                        <div class="mt-auto flex items-end justify-between pl-4">
+                            <p class="m-0 pb-4 text-sm">
+                                <?php echo esc_html($start_date); ?>
+                                <?php if ($end_date) {
+                                    echo '- ' . esc_html($end_date);
+                                } ?>
+                            </p>
+                            <div class="bg-viscar-blue px-2.5 py-1.25 text-white">
+                                <i class="bi bi-arrow-right text-[1.2rem]"></i>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
+            <?php endwhile; ?>
         </div>
-        <?php endwhile; ?>
-        <?php wp_reset_postdata(); ?>
-    </div>
 
     <?php else : ?>
 
-    <h3 class="soon-trainings"><?php _e('New trainings are coming soon'); ?></h3>
+        <h3 class="mt-[3em] mb-[1em] text-center font-black text-viscar-blue"><?php _e('New trainings are coming soon'); ?></h3>
 
-    <div class="loader-line trainings"></div>
-    <?php 
-endif;
-wp_reset_postdata();
-?>
+        <div class="loader-line trainings"></div>
+    <?php
+    endif;
+    wp_reset_postdata();
+    ?>
 </div>
 
 <?php get_footer(); ?>
