@@ -2151,11 +2151,6 @@ layer(vendor);
   }
 
   /* SINGLE TRAINING */
-  .training-poster > img {
-    height: auto;
-    object-fit: contain;
-  }
-
   .single-training-title {
     position: relative;
     font-size: 3rem;
@@ -2188,18 +2183,6 @@ layer(vendor);
 
     @media (max-width: 1024px) {
       position: relative;
-    }
-  }
-
-  .training-meta {
-    display: flex;
-    justify-content: space-evenly;
-    font-weight: 700;
-    border-top: 2px dashed;
-    margin-top: 2em;
-
-    @media (min-width: 320px) and (max-width: 767px) {
-      flex-direction: column;
     }
   }
 
