@@ -281,7 +281,7 @@ $solutions = array(
         <h2 class="text-center font-extrabold <?php echo $heading_colour; ?>">Our Solutions</h2>
 
         <?php /* Tab strip: scrolls sideways on small screens, spreads across the row from lg. Wired up in main.js ([data-solution-tabs]). */ ?>
-        <div class="mt-8 flex gap-8 overflow-x-auto lg:mt-12 lg:justify-between" role="tablist" aria-label="Our solutions" data-solution-tabs>
+        <div class="mt-8 flex lg:gap-8 gap-2 overflow-x-auto lg:mt-12 lg:justify-between" role="tablist" aria-label="Our solutions" data-solution-tabs>
             <?php foreach ($solutions as $i => $solution) : ?>
                 <button type="button" id="tab-<?php echo $solution['id']; ?>" class="max-w-60 flex-none cursor-pointer border-0 border-b-2 border-transparent bg-transparent px-1 pb-3 font-sans text-base leading-tight font-medium text-[#1a47c7] transition-colors duration-300 hover:text-viscar-blue aria-selected:border-[#1a47c7]" role="tab" aria-selected="<?php echo $i === 0 ? 'true' : 'false'; ?>" aria-controls="panel-<?php echo $solution['id']; ?>" <?php echo $i === 0 ? '' : 'tabindex="-1"'; ?>><?php echo $solution['label']; ?></button>
             <?php endforeach; ?>
