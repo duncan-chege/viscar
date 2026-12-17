@@ -91,9 +91,19 @@ $course_tabs = array(
 
 <section class="mx-auto max-w-360 px-8 py-15 md:px-15 lg:pb-28">
     <?php /* Wired up in main.js ([data-solution-tabs]). The selected tab's red bar sits over the grey line. */ ?>
-    <div class="grid max-w-292 grid-cols-2 items-start gap-x-4 border-t border-neutral-500 lg:gap-x-32" role="tablist" aria-label="Course categories" data-solution-tabs>
+    <div class="grid max-w-292 grid-cols-2 items-start gap-x-4 border-t border-neutral-500 lg:gap-x-32"
+        role="tablist" aria-label="Course categories" data-solution-tabs>
         <?php foreach ($course_tabs as $i => $tab) : ?>
-            <button type="button" id="tab-<?php echo $tab['id']; ?>" class="cursor-pointer border-0 border-t-3 border-transparent bg-transparent px-0 pt-4 text-left font-sans leading-tight font-bold text-neutral-500 transition-colors duration-300 hover:text-viscar-red aria-selected:border-viscar-red aria-selected:text-viscar-red md:text-xl text-base" role="tab" aria-selected="<?php echo $i === 0 ? 'true' : 'false'; ?>" aria-controls="panel-<?php echo $tab['id']; ?>" <?php echo $i === 0 ? '' : 'tabindex="-1"'; ?>><?php echo esc_html($tab['label']); ?></button>
+            <button type="button" id="tab-<?php echo $tab['id']; ?>"
+                class="-mt-0.5 cursor-pointer border-0 border-t-3 border-transparent bg-transparent px-0 pt-4
+                text-left text-base font-bold text-neutral-500 hover:text-viscar-red
+                aria-selected:border-viscar-red aria-selected:text-viscar-red md:text-xl"
+                role="tab"
+                aria-selected="<?php echo $i === 0 ? 'true' : 'false'; ?>"
+                aria-controls="panel-<?php echo $tab['id']; ?>"
+                <?php echo $i === 0 ? '' : 'tabindex="-1"'; ?>>
+                <?php echo esc_html($tab['label']); ?>
+            </button>
         <?php endforeach; ?>
     </div>
 
@@ -115,7 +125,7 @@ $course_tabs = array(
                     <div class="mt-6 grid items-center gap-6 md:grid-cols-[328px_minmax(0,1fr)] md:gap-13">
                         <img class="aspect-4/3 w-full object-cover" src="<?php echo $theme_img . $course['image']; ?>" alt="<?php echo esc_attr($course['alt']); ?>" loading="lazy">
 
-                        <div class="grid max-w-156 gap-4 text-lg leading-tight">
+                        <div class="grid max-w-156 gap-4 leading-tight">
                             <?php foreach ($course['text'] as $paragraph) : ?>
                                 <p class="m-0"><?php echo esc_html($paragraph); ?></p>
                             <?php endforeach; ?>
