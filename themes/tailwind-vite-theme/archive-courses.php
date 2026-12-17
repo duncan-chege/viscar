@@ -6,7 +6,7 @@ $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
 
 /*
  * Course tabs. Each course has:
- * - 'title', 'duration', 'mode' (Physical, Virtual or both), 'image' and 'alt'
+ * - 'title', 'duration', 'mode' (Physical, Virtual, Hybrid or a mix), 'image' and 'alt'
  * - 'text'       — an array of paragraphs
  * - 'highlights' — the closing bold lines, one per row
  * A tab with no courses shows a "coming soon" message.
@@ -82,7 +82,106 @@ $course_tabs = array(
     array(
         'id'      => 'engineering-courses',
         'label'   => 'Engineering and Emerging Technologies Courses',
-        'courses' => array(), // Placeholder: content to follow.
+        'courses' => array(
+            array(
+                'title'      => 'Programmable Logic Controllers (PLC) Training',
+                'duration'   => '5 days',
+                'mode'       => 'Physical',
+                'image'      => 'course-plc-scada.webp',
+                'alt'        => 'A hand on a PLC wired into a training panel with indicator lights and a touch screen',
+                'text'       => array(
+                    'Gain hands-on mastery in industrial control automation, from foundational relay logic and hardware wiring to PLC programming, interfacing, and systematic fault diagnosis using industrial training kits.',
+                    'Who should attend: Automation technicians, control engineers, industrial electricians and plant maintenance staff.',
+                ),
+                'highlights' => array(
+                    'Key skills: Hardware wiring and architecture, Ladder Logic and Function Block Diagram (FBD) programming, analog/digital I/O interfacing, timer/counter sequencing and live fault troubleshooting.',
+                ),
+            ),
+            array(
+                'title'      => 'Supervisory Control and Data Acquisition (SCADA) Training',
+                'duration'   => '5 days',
+                'mode'       => 'Physical/Virtual',
+                'image'      => 'course-plc-scada.webp',
+                'alt'        => 'A touch screen showing a process diagram on an industrial control training panel',
+                'text'       => array(
+                    'Develop practical skills in designing, configuring, and integrating SCADA systems with field-level PLCs for real-time industrial process monitoring, alarm management, and data logging.',
+                    'Who should attend: Control and instrumentation engineers, process engineers, industrial electricians and automation specialists.',
+                ),
+                'highlights' => array(
+                    'Key skills: HMI/SCADA screen creation, tag database configuration, PLC-to-SCADA communication protocols, alarm and trend management and system fault diagnostics.',
+                ),
+            ),
+            array(
+                'title'      => 'Variable Frequency Drives (VFD) Training',
+                'duration'   => '5 days',
+                'mode'       => 'Physical',
+                'image'      => 'course-vfd.webp',
+                'alt'        => 'An electric motor wired to contactors and a variable frequency drive on a workbench',
+                'text'       => array(
+                    'Master the installation, parameter configuration, speed and torque control, and maintenance of AC motor drive systems to optimize industrial motor performance and energy efficiency.',
+                    'Who should attend: Electrical engineers, automation engineers, maintenance technicians and plant operators.',
+                ),
+                'highlights' => array(
+                    'Key skills: VFD sizing and wiring, motor parameter commissioning, V/f and vector control modes, PLC-VFD interfacing and drive fault diagnostics.',
+                ),
+            ),
+            array(
+                'title'      => 'Electrical Systems Design (ESD) Training',
+                'duration'   => '4 weeks',
+                'mode'       => 'Virtual/Hybrid',
+                'image'      => 'course-electrical-systems-design.webp',
+                'alt'        => 'Trainees watching a component being fitted inside an electrical panel',
+                'text'       => array(
+                    'Build practical competency in designing compliant, safe, and efficient commercial and industrial electrical installations, from load profiling and single-line diagrams to cable sizing and protection coordination.',
+                    'Who should attend: Electrical engineers, MEP consultants, project engineers and electrical technologists.',
+                ),
+                'highlights' => array(
+                    'Key skills: Load calculations, single-line diagram (SLD) drafting, cable and switchgear sizing, short-circuit and voltage-drop analysis, earthing/lightning protection and statutory compliance.',
+                ),
+            ),
+            array(
+                'title'      => 'Hydraulics & Electro-Hydraulics Control Training',
+                'duration'   => '5 days',
+                'mode'       => 'Physical/Virtual',
+                'image'      => 'course-hydraulics.webp',
+                'alt'        => 'Two people smiling as they connect hoses on a hydraulics training rig',
+                'text'       => array(
+                    'Master industrial fluid power systems from fundamental hydraulic principles and circuit diagram reading to automated electro-hydraulic control, assembly, and fault troubleshooting.',
+                    'Who should attend: Mechanical engineers, heavy machinery technicians, maintenance staff, plant operators and automation professionals.',
+                ),
+                'highlights' => array(
+                    'Key skills: Circuit schematic interpretation, installation and repair of pumps, directional/proportional valves, cylinders and accumulators, Festo FluidSIM simulation and electro-hydraulic control design.',
+                ),
+            ),
+            array(
+                'title'      => 'Pneumatics & Electro-Pneumatics Control Training',
+                'duration'   => '5 days',
+                'mode'       => 'Physical',
+                'image'      => 'course-pneumatics.webp',
+                'alt'        => 'A trainer in an orange vest showing pneumatic components to a group of trainees',
+                'text'       => array(
+                    'Gain hands-on expertise in compressed-air preparation, pneumatic actuation, sequential valve logic, and PLC-integrated electro-pneumatic control systems for modern automated production lines.',
+                    'Who should attend: Automation engineers, plant maintenance technicians, manufacturing engineers and machine operators.',
+                ),
+                'highlights' => array(
+                    'Key skills: Compressed-air treatment and distribution, pneumatic circuit design and Festo FluidSIM simulation, solenoid valve and sensor integration, electro-pneumatic sequencing and fault troubleshooting.',
+                ),
+            ),
+            array(
+                'title'      => 'Engineering Graduate Development Program (EGDP)',
+                'duration'   => '13 weeks',
+                'mode'       => 'Hybrid',
+                'image'      => 'course-egdp.webp',
+                'alt'        => 'Three trainees wiring an automation training panel together',
+                'text'       => array(
+                    'Viscar’s flagship career-launching program bridging the gap between academic engineering education and industry practice through intensive hands-on technical labs, industrial software mastery, and real-world engineering projects.',
+                    'Who should attend: Recent engineering graduates and entry-level technical professionals across electrical, mechanical, mechatronics, instrumentation and ICT disciplines.',
+                ),
+                'highlights' => array(
+                    'Key skills: Hands-on PLC and SCADA programming, hydraulics and pneumatics simulation and assembly, electrical and electronics troubleshooting, engineering design and workplace readiness.',
+                ),
+            ),
+        ),
     ),
 );
 ?>
