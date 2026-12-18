@@ -147,8 +147,9 @@ function viscar_first_category_slug()
 }
 
 /**
- * Published trainings that have not ended yet. $limit is the most to return (-1 for all).
+ * Published trainings that have not ended yet, earliest start date first. $limit is the most to return (-1 for all).
  * A training is listed until the end of its end date; one without an end date is always listed.
+ * The start date is required: sorting by it leaves out trainings that have none.
  */
 function viscar_upcoming_trainings($limit = -1)
 {
@@ -156,6 +157,8 @@ function viscar_upcoming_trainings($limit = -1)
         'post_type'      => 'upcoming-trainings',
         'post_status'    => 'publish',
         'posts_per_page' => $limit,
+        'meta_key'       => 'start_date',
+        'orderby'        => array('meta_value' => 'ASC', 'title' => 'ASC'),
         'meta_query'     => array(
             'relation' => 'OR',
             array('key' => 'end_date', 'value' => current_time('Y-m-d'), 'compare' => '>=', 'type' => 'DATE'),
