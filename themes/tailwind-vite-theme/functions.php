@@ -147,6 +147,30 @@ function viscar_first_category_slug()
 }
 
 /**
+ * Logos in one category ('clients' or 'partners'), each with its image 'id' and company 'name'.
+ * They are managed under "Clients & Partners" in the admin (post type set up in CPT UI):
+ * the title is the company name and the featured image is the logo.
+ */
+function viscar_get_logos($category)
+{
+    $posts = get_posts(array(
+        'post_type'     => 'clients-partners',
+        'category_name' => $category,
+        'numberposts'   => -1,
+        'orderby'       => array('menu_order' => 'ASC', 'title' => 'ASC'),
+    ));
+
+    $logos = array();
+    foreach ($posts as $post) {
+        $image_id = get_post_thumbnail_id($post);
+        if ($image_id) {
+            $logos[] = array('id' => $image_id, 'name' => get_the_title($post));
+        }
+    }
+    return $logos;
+}
+
+/**
  * Filter to disable Rank Math's Content AI and Table of Contents tests.
  */
 add_filter('rank_math/researches/tests', function ($tests, $type) {
