@@ -186,8 +186,8 @@ $red_card_heights = array('min-h-69', 'min-h-74.5', 'min-h-72');
 
 // Dashed rule above a training item (19px pattern: 55% dash, rest gap).
 // The mobile-only version is removed again from md up.
-$training_dash        = 'bg-[linear-gradient(to_right,var(--color-viscar-blue)_55%,transparent_0)] bg-size-[19px_2px] bg-position-[top_left] bg-repeat-x pt-6.5';
-$training_dash_mobile = $training_dash . ' md:bg-none md:pt-0';
+$training_dash        = 'bg-[linear-gradient(to_right,var(--color-viscar-blue)_55%,transparent_0)] bg-size-[19px_2px] bg-position-[top_left] bg-repeat-x';
+$training_dash_mobile = $training_dash . ' md:bg-none';
 ?>
 
 <section class="px-8 pt-22.5" id="solutions">
@@ -324,10 +324,10 @@ $up_trainings = new WP_Query(array(
                     }
                     $start_date = viscar_format_date(viscar_field('start_date'));
                     $end_date   = viscar_format_date(viscar_field('end_date'));
-                    ?>
-                    <a href="<?php the_permalink(); ?>" class="group pb-6 <?php echo $dash; ?>">
+                ?>
+                    <a href="<?php the_permalink(); ?>" class="group py-6 <?php echo $dash; ?>">
                         <h5 class="font-bold capitalize leading-[1.1] text-viscar-blue transition-colors duration-300 group-hover:text-viscar-red"><?php the_title(); ?></h5>
-                        <p class="mt-2.5 text-base font-medium text-[#5e5e5e]">
+                        <p class="my-2 text-base font-medium text-[#5e5e5e]">
                             <?php echo esc_html($start_date); ?>
                             <?php if ($end_date) {
                                 echo '- ' . esc_html($end_date);
