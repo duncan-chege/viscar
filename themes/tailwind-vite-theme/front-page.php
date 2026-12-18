@@ -155,27 +155,27 @@ $capabilities = array(
 // Delivery modes: the first column is rendered in blue, the second in red.
 $delivery_columns = array(
     array(
-        array('title' => 'Training', 'text' => 'Practical, instructor-led, online and blended learning.', 'icon' => 'training.svg', 'link' => '#', 'featured' => true),
-        array('title' => 'Technical Support', 'text' => 'Engineering and technical personnel supporting client operations.', 'icon' => 'technical-support.svg', 'link' => '#'),
-        array('title' => 'Talent Development', 'text' => 'Structured programmes that build engineering and leadership capacity.', 'icon' => 'talent-dev.svg', 'link' => '#'),
+        array('title' => 'Training', 'text' => 'Practical, instructor-led, online and blended learning.', 'icon' => 'training.svg'),
+        array('title' => 'Technical Support', 'text' => 'Engineering and technical personnel supporting client operations.', 'icon' => 'technical-support.svg'),
+        array('title' => 'Talent Development', 'text' => 'Structured programmes that build engineering and leadership capacity.', 'icon' => 'talent-dev.svg'),
     ),
     array(
-        array('title' => 'Consultancy', 'text' => 'Structured advisory engagements tailored to client needs.', 'icon' => 'consultancy.svg', 'link' => '#'),
-        array('title' => 'System Integration Projects', 'text' => 'Design, supply, installation, testing and commissioning.', 'icon' => 'system-integration.svg', 'link' => '#'),
-        array('title' => 'Managed Services', 'text' => 'Ongoing outsourced technical, maintenance or ICT support.', 'icon' => 'managed-services.svg', 'link' => '#'),
+        array('title' => 'Consultancy', 'text' => 'Structured advisory engagements tailored to client needs.', 'icon' => 'consultancy.svg'),
+        array('title' => 'System Integration Projects', 'text' => 'Design, supply, installation, testing and commissioning.', 'icon' => 'system-integration.svg'),
+        array('title' => 'Managed Services', 'text' => 'Ongoing outsourced technical, maintenance or ICT support.', 'icon' => 'managed-services.svg'),
     ),
 );
 
 // Per-column colours for the delivery cards.
 $delivery_styles = array(
     array(
-        'card'  => 'hover:border-sky-blue hover:shadow-[inset_0_0_0_1px_var(--color-viscar-blue)]',
+        'card'  => 'border-viscar-blue',
         'icon'  => 'bg-light-blue',
         'title' => 'text-viscar-blue',
         'arrow' => 'bg-viscar-blue',
     ),
     array(
-        'card'  => 'hover:border-light-red hover:shadow-[inset_0_0_0_1px_var(--color-viscar-red)]',
+        'card'  => 'border-viscar-red',
         'icon'  => 'bg-light-red/25',
         'title' => 'text-viscar-red',
         'arrow' => 'bg-viscar-red',
@@ -183,8 +183,6 @@ $delivery_styles = array(
 );
 // The red column's cards are slightly taller, as in the design.
 $red_card_heights = array('min-h-69', 'min-h-74.5', 'min-h-72');
-// The featured card shows the active border until any card in the board is hovered.
-$featured_card = '[.hp-deliver-board:not(:hover)_&]:border-viscar-blue [.hp-deliver-board:not(:hover)_&]:shadow-[inset_0_0_0_1px_var(--color-viscar-blue)]';
 
 // Dashed rule above a training item (19px pattern: 55% dash, rest gap).
 // The mobile-only version is removed again from md up.
@@ -249,16 +247,14 @@ $training_dash_mobile = $training_dash . ' md:bg-none md:pt-0';
             $style = $delivery_styles[$col_index]; ?>
             <div class="relative flex w-full flex-col gap-6 sm:w-65 sm:gap-10.75<?php echo $col_index ? ' sm:pt-21' : ''; ?>">
                 <?php foreach ($modes as $mode_index => $mode) :
-                    $height = $col_index ? $red_card_heights[$mode_index] : 'min-h-69';
-                    $featured = !empty($mode['featured']) ? ' ' . $featured_card : ''; ?>
-                    <a href="<?php echo $home . $mode['link']; ?>" class="flex flex-col items-center rounded-[14px] border border-[#ababad] bg-white px-5.5 pt-8 pb-4.5 text-center transition-[border-color,box-shadow] duration-300 <?php echo $height . ' ' . $style['card'] . $featured; ?>">
+                    $height = $col_index ? $red_card_heights[$mode_index] : 'min-h-69'; ?>
+                    <div class="flex flex-col items-center rounded-[14px] border-2 bg-white p-5 pt-8 text-center <?php echo $height . ' ' . $style['card']; ?>">
                         <span class="flex h-20.75 w-20.75 items-center justify-center rounded-full <?php echo $style['icon']; ?>">
                             <img class="h-17.5 w-17.5 object-contain" src="<?php echo $theme_img . $mode['icon']; ?>" alt="">
                         </span>
                         <h3 class="mt-4.5 text-[1.125rem] font-bold leading-[1.1] <?php echo $style['title']; ?>"><?php echo esc_html($mode['title']); ?></h3>
                         <p class="mt-3.5 mb-5 px-3 text-[0.95rem] font-medium leading-[1.1] text-[#222]"><?php echo esc_html($mode['text']); ?></p>
-                        <span class="mt-auto flex h-6 w-6 items-center justify-center rounded-full text-[0.7rem] text-white [-webkit-text-stroke:1px_#fff] <?php echo $style['arrow']; ?>"><i class="bi bi-chevron-right"></i></span>
-                    </a>
+                    </div>
                 <?php endforeach; ?>
             </div>
         <?php endforeach; ?>
