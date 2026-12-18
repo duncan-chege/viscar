@@ -147,6 +147,25 @@ function viscar_first_category_slug()
 }
 
 /**
+ * Published trainings that have not ended yet. $limit is the most to return (-1 for all).
+ * A training is listed until the end of its end date; one without an end date is always listed.
+ */
+function viscar_upcoming_trainings($limit = -1)
+{
+    return new WP_Query(array(
+        'post_type'      => 'upcoming-trainings',
+        'post_status'    => 'publish',
+        'posts_per_page' => $limit,
+        'meta_query'     => array(
+            'relation' => 'OR',
+            array('key' => 'end_date', 'value' => current_time('Y-m-d'), 'compare' => '>=', 'type' => 'DATE'),
+            array('key' => 'end_date', 'compare' => 'NOT EXISTS'),
+            array('key' => 'end_date', 'value' => ''),
+        ),
+    ));
+}
+
+/**
  * Logos in one category ('clients' or 'partners'), each with its image 'id' and company 'name'.
  * They are managed under "Clients & Partners" in the admin (post type set up in CPT UI):
  * the title is the company name and the featured image is the logo.

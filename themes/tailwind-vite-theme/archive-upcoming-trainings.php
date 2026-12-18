@@ -9,10 +9,7 @@
 <?php get_template_part('template-parts/circuit-hero', null, array('title' => 'Upcoming Trainings')); ?>
 
 <?php
-$args = array(
-    'post_type' => 'upcoming-trainings',
-);
-$upcoming = new WP_Query($args);
+$upcoming = viscar_upcoming_trainings();
 ?>
 
 <div class="m-6 lg:mx-40 lg:my-12">

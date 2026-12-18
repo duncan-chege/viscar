@@ -285,10 +285,7 @@ $project_img = 'h-full w-full object-cover transition-transform duration-400 eas
 </section>
 
 <?php
-$up_trainings = new WP_Query(array(
-    'post_type'      => 'upcoming-trainings',
-    'posts_per_page' => 4,
-));
+$up_trainings = viscar_upcoming_trainings(4);
 ?>
 
 <section class="mt-17.5 grid bg-light-blue md:mt-29.25 md:grid-cols-[35.7%_1fr]">

@@ -14,8 +14,7 @@
 
     <?php
     $theme_uri = get_template_directory_uri();
-    $upcoming_trainings = wp_count_posts('upcoming-trainings');
-    $number_trainings = isset($upcoming_trainings->publish) ? (int) $upcoming_trainings->publish : 0;
+    $number_trainings = viscar_upcoming_trainings()->post_count;
     ?>
 
     <header>
