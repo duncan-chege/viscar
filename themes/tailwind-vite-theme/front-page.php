@@ -63,18 +63,6 @@ get_header();
 
                 <li class="splide__slide md:flex -mx-3 -mt-3 mb-3 last:-mb-3">
                     <div class="center-hero-text flex-1 lg:flex-none lg:w-1/2">
-                        <h1> Discover our top engineering and IT courses.</h1>
-                        <h5> Viscar partners with organisations to build engineering, technology and technical capabilities that support sustainable industrial growth. </h5>
-                        <a href="<?php echo esc_url(home_url('/')); ?>courses" class="btn"> View Courses </a>
-                    </div>
-                    <div class="hidden flex-1 p-0 md:block lg:flex-none lg:w-1/2">
-                        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/people-studying.png"
-                            alt="">
-                    </div>
-                </li>
-
-                <li class="splide__slide md:flex -mx-3 -mt-3 mb-3 last:-mb-3">
-                    <div class="center-hero-text flex-1 lg:flex-none lg:w-1/2">
                         <h1> Viscar Industrial Capacity Ltd</h1>
                         <h5> We deliver our services through training, consulting, resourcing and managed services in
                             engineering technology </h5>
