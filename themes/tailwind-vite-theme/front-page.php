@@ -232,7 +232,7 @@ $training_dash_mobile = $training_dash . ' md:bg-none md:pt-0';
 <section class="mx-auto grid max-w-360 grid-cols-1 gap-x-8 gap-y-12 px-8 pt-22.5 min-[1100px]:grid-cols-[minmax(0,1fr)_588px] min-[1100px]:pt-35 min-[1100px]:pr-29.5 min-[1100px]:pl-11.5">
     <div class="top-[max(2rem,calc(50vh-7rem))] self-start min-[1100px]:sticky min-[1100px]:mt-58 min-[1100px]:max-w-140">
         <h2 class="text-[1.75rem] font-extrabold leading-[1.2] text-viscar-red md:text-[2.25rem]">How We Deliver</h2>
-        <p class="mt-6 text-[1.1rem] font-medium leading-[1.35] text-viscar-blue min-[1100px]:mt-11 min-[1100px]:leading-[1.1]">Whichever business unit a client engages, Viscar delivers through six complementary modes. Clients may begin with one service and engage others as their needs evolve.</p>
+        <p class="mt-6 font-medium leading-[1.35] text-viscar-blue min-[1100px]:mt-11 min-[1100px]:leading-[1.1]">Whichever business unit a client engages, Viscar delivers through six complementary modes. Clients may begin with one service and engage others as their needs evolve.</p>
     </div>
 
     <div class="hp-deliver-board relative mx-auto flex w-full max-w-[320px] flex-col gap-6 sm:w-147 sm:max-w-none sm:flex-row sm:gap-17">
