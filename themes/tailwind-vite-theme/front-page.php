@@ -73,18 +73,6 @@ get_header();
                             alt="">
                     </div>
                 </li>
-
-                <li class="splide__slide md:flex -mx-3 -mt-3 mb-3 last:-mb-3">
-                    <div class="center-hero-text flex-1 lg:flex-none lg:w-1/2">
-                        <h1> Our Solutions </h1>
-                        <h5> We solve issues affecting technology & engineering industries </h5>
-                        <a href="#solutions" class="btn"> View Solutions </a>
-                    </div>
-                    <div class="hidden flex-1 p-0 md:block lg:flex-none lg:w-1/2">
-                        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/second-slide.png"
-                            alt="">
-                    </div>
-                </li>
             </ul>
         </div>
     </section>
