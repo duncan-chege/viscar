@@ -14,9 +14,8 @@ $heading_colour = 'text-viscar-blue';
  * Solution tabs. Each tab has a photo (sticky beside the content from lg) and
  * a list of groups. A group can have:
  * - 'text'    — a paragraph, or an array of paragraphs
- * - 'items'   — numbered entries (title, optional 'duration' shown on its own line under the title, optional text, optional 'link' for a "View Training" button)
+ * - 'items'   — numbered entries (title, optional 'duration' shown on its own line under the title, optional text)
  * - 'bullets' — a bulleted list */
-$courses = $home . 'courses/';
 
 $solutions = array(
     array(
@@ -35,17 +34,14 @@ $solutions = array(
                     array(
                         'title' => 'Programmable Logic Controllers (PLC)',
                         'text'  => 'Fundamentals to Advanced Level — Siemens S7-1500/1200 & TIA Portal, Ladder Logic, I/O Wiring & Fault Diagnostics',
-                        'link'  => $courses,
                     ),
                     array(
                         'title' => 'Supervisory Control And Data Acquisition (SCADA)',
                         'text'  => 'System Architecture, HMI Graphic Interface Design, Alarm Management & Driver/Tag Configuration',
-                        'link'  => $courses,
                     ),
                     array(
                         'title' => 'Variable Frequency Drives (VFDs)',
                         'text'  => 'Motor Drive Systems, Parameterization, Speed/Torque Control & PLC Integration',
-                        'link'  => $courses,
                     ),
                     array(
                         'title' => 'Industry 4.0',
@@ -110,7 +106,6 @@ $solutions = array(
                     array(
                         'title' => 'Electrical Systems Design (ESD)',
                         'text'  => '40-hour hybrid course (AutoCAD Electrical & EPLAN) covering schematic design, load calculation, BOM generation, MCC/PFC panel design, earthing, and standards compliance (IEC, BS, KEBS, EPRA).',
-                        'link'  => $courses,
                     ),
                 ),
             ),
@@ -203,12 +198,10 @@ $solutions = array(
                         'title'    => 'Hydraulics and Electro-Hydraulics Training',
                         'duration' => '4 weeks / 40 hours, Hybrid',
                         'text'     => 'Comprehensive training on pumps, directional/proportional valves, cylinders, accumulators, circuit schematic interpretation, and electro-hydraulic control design using Festo FluidSIM software and electro-hydraulic training rigs.',
-                        'link'     => $courses,
                     ),
                     array(
                         'title' => 'Pneumatics and Electro-Pneumatics Training',
                         'text'  => 'Practical mastery of compressed-air preparation, pneumatic actuators, valve manifolds, electro-pneumatic sequencing, and PLC-integrated pneumatic circuits using didactic simulation benches',
-                        'link'  => $courses,
                     ),
                 ),
             ),
@@ -314,9 +307,6 @@ $solutions = array(
                                             <h5 class="font-bold leading-tight text-[#1a47c7]"><?php echo ($n + 1) . '. ' . esc_html($item['title']); ?><?php if (!empty($item['duration'])) : ?><span class="block">(<?php echo esc_html($item['duration']); ?>)</span><?php endif; ?></h5>
                                             <?php if (!empty($item['text'])) : ?>
                                                 <p class="mt-2 mb-0"><?php echo esc_html($item['text']); ?></p>
-                                            <?php endif; ?>
-                                            <?php if (!empty($item['link'])) : ?>
-                                                <a class="btn btn-outline btn-sm mt-4 [--btn-border-width:1px] [--btn-padding:0.2rem_0.75rem] [--btn-radius:20px]" href="<?php echo esc_url($item['link']); ?>">View Training</a>
                                             <?php endif; ?>
                                         </li>
                                     <?php endforeach; ?>
