@@ -146,10 +146,10 @@ $home      = esc_url(home_url('/'));
 $section_title = 'text-center text-[1.75rem] font-extrabold leading-[1.2] text-viscar-red md:text-[2.25rem]';
 
 $capabilities = array(
-    array('title' => 'ICT &amp; Digital<br>Transformation', 'icon' => 'dig-transform-icon.svg', 'link' => 'digital-transformation'),
-    array('title' => 'Engineering &amp;<br>Emerging Technologies', 'icon' => 'ind-automation-icon.svg', 'link' => 'industrial-automation'),
+    array('title' => 'ICT &amp; Digital<br>Transformation', 'icon' => 'dig-transform-icon.svg', 'link' => 'ict-digital-transformation'),
+    array('title' => 'Engineering &amp;<br>Emerging Technologies', 'icon' => 'ind-automation-icon.svg', 'link' => 'engineering-emerging-technologies'),
     array('title' => 'Safety In<br>Engineering', 'icon' => 'safe-engineering-icon.svg', 'link' => 'safety-in-engineering'),
-    array('title' => 'Engineering Talent &amp;<br>Managed Services', 'icon' => 'lead-engineering-icon.svg', 'link' => 'leadership-in-engineering'),
+    array('title' => 'Engineering Talent &amp;<br>Managed Services', 'icon' => 'lead-engineering-icon.svg', 'link' => 'engineering-talent-managed-services'),
 );
 
 // Delivery modes: the first column is rendered in blue, the second in red.
