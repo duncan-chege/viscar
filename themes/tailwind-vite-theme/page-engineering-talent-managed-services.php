@@ -29,11 +29,6 @@ $areas = array(
         'tags'  => array('Fresh graduates', 'Industry-ready engineers'),
     ),
     array(
-        'title' => 'Leadership in Engineering Advancement Program (LEAP)',
-        'icon'  => 'user-check',
-        'tags'  => array('Structured training', 'Mentorship', 'All career levels', 'Women in Engineering tracks'),
-    ),
-    array(
         'title' => 'Industrial Technical Support &amp; Resourcing',
         'icon'  => 'wrench',
         'tags'  => array('Skilled engineering personnel', 'Deployed to client sites'),
