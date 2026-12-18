@@ -345,41 +345,20 @@ $up_trainings = new WP_Query(array(
     </div>
 </section>
 
-<section class="p-8 md:pt-27.5 md:pb-0">
-    <h2 class="<?php echo $section_title; ?>">Our Clients &amp; Partners</h2>
-    <?php
-    // Logos come from the page's "images" field. Each one's alt text is taken from its Media Library entry, when it has one.
-    $logos = array();
-    foreach ((array) viscar_field('images', get_option('page_on_front')) as $image) {
-        if (empty($image['logo_image'])) {
-            continue;
-        }
-        $attachment_id = attachment_url_to_postid($image['logo_image']);
-        $logos[] = array(
-            'src' => $image['logo_image'],
-            'alt' => $attachment_id ? get_post_meta($attachment_id, '_wp_attachment_image_alt', true) : '',
-        );
-    }
-    ?>
-    <?php if ($logos) : ?>
-        <?php /* Two endless rows: each holds its logos twice and slides by one copy (keyframes: marquee in input.css), so the loop has no seam. Reduced-motion visitors get still, wrapped rows. */ ?>
-        <div class="mt-10 space-y-8 overflow-hidden mask-x-from-90% md:mt-14 md:space-y-12">
-            <?php foreach (array_chunk($logos, (int) ceil(count($logos) / 2)) as $row) : ?>
-                <div class="flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:w-auto motion-reduce:animate-none">
-                    <?php foreach (array(false, true) as $copy) : ?>
-                        <ul class="flex shrink-0 list-none items-center motion-reduce:shrink motion-reduce:flex-wrap motion-reduce:justify-center <?php echo $copy ? 'motion-reduce:hidden' : ''; ?>" <?php echo $copy ? 'aria-hidden="true"' : ''; ?>>
-                            <?php foreach ($row as $logo) : ?>
-                                <li class="px-6 md:px-10">
-                                    <img class="h-14 w-auto max-w-60 object-contain md:h-20" src="<?php echo esc_url($logo['src']); ?>" alt="<?php echo $copy ? '' : esc_attr($logo['alt']); ?>" loading="lazy">
-                                </li>
-                            <?php endforeach; ?>
-                        </ul>
-                    <?php endforeach; ?>
-                </div>
-            <?php endforeach; ?>
-        </div>
-    <?php endif; ?>
-</section>
+<?php
+$partners = viscar_get_logos('partners');
+$clients  = viscar_get_logos('clients');
+?>
+
+<?php if ($partners || $clients) : ?>
+    <section class="p-8 md:pt-27.5 md:pb-0">
+        <h2 class="<?php echo $section_title; ?>">Our Clients &amp; Partners</h2>
+        <?php
+        get_template_part('template-parts/logo-rows', null, array('logos' => $partners, 'rows' => 1));
+        get_template_part('template-parts/logo-rows', null, array('logos' => $clients, 'rows' => 1, 'reverse' => true, 'class' => $partners ? 'mt-8 md:mt-12' : 'mt-10 md:mt-14'));
+        ?>
+    </section>
+<?php endif; ?>
 
 <?php /* The CTA overlaps the top of the footer; `.home .site-footer` in input.css adds the matching footer padding. */ ?>
 <section class="relative z-2 -mb-15 px-8 pt-17.5 md:-mb-27.5 md:pt-30">
