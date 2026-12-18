@@ -5,6 +5,7 @@
 get_header();
 
 $theme_img = esc_url(get_template_directory_uri()) . '/assets/img/';
+$home      = esc_url(home_url('/'));
 
 // Heading colour used in the specialist areas section.
 $heading_colour = 'text-stone-900';
@@ -81,6 +82,7 @@ $areas = array(
             <?php endforeach; ?>
         </div>
     </div>
+    <a class="btn btn-center mt-16" href="<?php echo $home; ?>contacts/">Request a Consultation</a>
 </section>
 
 <?php get_footer(); ?>
