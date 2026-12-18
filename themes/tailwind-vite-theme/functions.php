@@ -166,6 +166,15 @@ function viscar_upcoming_trainings($limit = -1)
 }
 
 /**
+ * Whether a training's end date has passed (same rule as viscar_upcoming_trainings()).
+ */
+function viscar_training_has_ended($post_id)
+{
+    $end_date = get_post_meta($post_id, 'end_date', true);
+    return $end_date && $end_date < current_time('Y-m-d');
+}
+
+/**
  * Logos in one category ('clients' or 'partners'), each with its image 'id' and company 'name'.
  * They are managed under "Clients & Partners" in the admin (post type set up in CPT UI):
  * the title is the company name and the featured image is the logo.

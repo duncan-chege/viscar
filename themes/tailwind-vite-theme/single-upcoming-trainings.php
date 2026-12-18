@@ -1,4 +1,8 @@
-<?php get_header(); ?>
+<?php
+get_header();
+
+$has_ended = viscar_training_has_ended(get_queried_object_id());
+?>
 
 <div class="relative">
     <?php while (have_posts()) : the_post(); ?>
@@ -11,9 +15,13 @@
             <div class="flex-1 p-3 lg:sticky lg:top-0 lg:w-2/5 lg:flex-none lg:self-start">
                 <?php the_post_thumbnail('post-thumbnail', array('class' => 'block h-auto w-full')); ?>
 
-                <div class="mt-6 mb-4 flex justify-around">
+                <div class="mt-6 mb-4 flex items-center justify-around gap-4">
                     <a href="<?php echo esc_url(home_url('/')); ?>upcoming-trainings" class="btn btn-sm btn-blue btn-invert"> Back to Trainings </a>
-                    <button type="button" class="btn btn-sm btn-invert register" data-toggle="modal" data-target="#"> Register </button>
+                    <?php if ($has_ended) : ?>
+                        <p class="m-0 font-bold text-viscar-red">This training has ended</p>
+                    <?php else : ?>
+                        <button type="button" class="btn btn-sm btn-invert register" data-toggle="modal" data-target="#"> Register </button>
+                    <?php endif; ?>
                 </div>
             </div>
 
@@ -38,6 +46,7 @@
 
     <?php endwhile; ?>
 
+    <?php if (!$has_ended) : ?>
     <?php /* Registration popup. Keep the "popup", "close-btn" and "register" classes: main.js opens and closes it with them, and the Zoho form styles in input.css need "popup".
              The Zoho form's "Training" field (LEADCF8) is filled with this training's name and hidden. */ ?>
     <div class="popup fixed inset-0 z-1000 hidden justify-end overflow-hidden bg-[#333]/40" data-prefill-field="LEADCF8" data-prefill-value="<?php echo esc_attr(get_post_field('post_title', get_queried_object_id())); ?>">
@@ -50,6 +59,7 @@
             </script>
         </div>
     </div>
+    <?php endif; ?>
 </div>
 
 <?php get_footer(); ?>
